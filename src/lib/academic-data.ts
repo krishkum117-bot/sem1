@@ -40,6 +40,12 @@ export interface QuestionItem {
   matched_topic: string;
   matched_topic_id: string | null;
   complete_answer: string;
+  answer_length_label?: string;
+  answers_by_marks?: {
+    two_mark: string;
+    four_mark: string;
+    twelve_mark: string;
+  };
   key_points: string[];
   either_or_group: string | null;
   preparation_status: PrepStatus;

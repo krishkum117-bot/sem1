@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import {
@@ -17,6 +17,14 @@ import { DashboardShell } from "@/components/DashboardShell";
 import { getQuestionById, type PrepStatus } from "@/lib/academic-data";
 import { useStudy } from "@/components/StudyProvider";
 
+type FormatKey = "two_mark" | "four_mark" | "twelve_mark";
+
+const FORMAT_LABELS: Record<FormatKey, string> = {
+  two_mark: "2 MARKS — SHORT ANSWER",
+  four_mark: "4 MARKS — MEDIUM ANSWER",
+  twelve_mark: "12 MARKS — DETAILED ANSWER",
+};
+
 export default function QuestionDetailPage() {
   const params = useParams<{ id: string }>();
   const qid = decodeURIComponent(params?.id || "");
@@ -24,6 +32,10 @@ export default function QuestionDetailPage() {
 
   const { getQuestionStatus, setQuestionStatus, isBookmarked, toggleBookmark } =
     useStudy();
+
+  const defaultFormat: FormatKey =
+    q?.marks === 2 ? "two_mark" : q?.marks === 12 ? "twelve_mark" : "four_mark";
+  const [selectedFormat, setSelectedFormat] = useState<FormatKey>(defaultFormat);
 
   if (!q) {
     return (
@@ -45,9 +57,12 @@ export default function QuestionDetailPage() {
   const prepared = status === "revised" || status === "mastered";
   const bookmarked = isBookmarked(q.id);
 
-  // Extract topic index from matched_topic_id (e.g. PHYSICS-U1-T4 -> 4)
   const topicIndexMatch = q.matched_topic_id?.match(/-T(\d+)$/);
   const topicIndex = topicIndexMatch ? topicIndexMatch[1] : null;
+
+  const displayedAnswer =
+    q.answers_by_marks?.[selectedFormat] || q.complete_answer;
+  const activeLengthLabel = FORMAT_LABELS[selectedFormat];
 
   return (
     <DashboardShell
@@ -126,7 +141,7 @@ export default function QuestionDetailPage() {
               {q.marks} Marks ({q.exam_part})
             </span>
             <span className="rounded-md border border-white/10 bg-[#0B0B0F] px-2.5 py-0.5 text-xs text-[#A1A1AA]">
-              {q.classification}
+              {q.source_origin || "TEACHER-PROVIDED"}
             </span>
             <span className="rounded-md border border-rose-500/35 bg-rose-500/10 px-2.5 py-0.5 text-xs font-semibold text-rose-300">
               {q.priority_level} (Score {q.priority_score})
@@ -184,7 +199,7 @@ export default function QuestionDetailPage() {
                 Document Appearances
               </div>
               <div className="mt-1 text-sm font-bold text-white">
-                {q.appearance_count} time{q.appearance_count > 1 ? "s" : ""}
+                {q.appearance_count} time{q.appearance_count === 1 ? "" : "s"}
               </div>
             </div>
             <div className="rounded-xl border border-white/[0.06] bg-[#0B0B0F] p-4">
@@ -199,7 +214,7 @@ export default function QuestionDetailPage() {
                     <Flame className="h-4 w-4 text-[#C084FC]" /> Important
                   </>
                 ) : (
-                  "Standard"
+                  "Syllabus Practice"
                 )}
               </div>
             </div>
@@ -225,14 +240,47 @@ export default function QuestionDetailPage() {
           </div>
         </section>
 
-        {/* Complete Answer */}
+        {/* Complete Exam-Ready Answer with Format Switcher */}
         <section className="surface-card rounded-2xl p-6">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#C084FC]">
-            <Sparkles className="h-3.5 w-3.5" />
-            Complete Exam-Ready Answer ({q.marks} Marks)
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#C084FC]">
+                <Sparkles className="h-3.5 w-3.5" />
+                {activeLengthLabel}
+              </div>
+              <p className="mt-0.5 text-[11px] text-[#A1A1AA]">
+                Allotted marks: {q.marks}M · Switch format below if needed
+              </p>
+            </div>
+
+            {q.answers_by_marks && (
+              <div className="flex flex-wrap gap-1.5">
+                {(
+                  [
+                    { key: "two_mark", label: "2M Short" },
+                    { key: "four_mark", label: "4M Medium" },
+                    { key: "twelve_mark", label: "12M Detailed" },
+                  ] as const
+                ).map((fmt) => (
+                  <button
+                    key={fmt.key}
+                    type="button"
+                    onClick={() => setSelectedFormat(fmt.key)}
+                    className={`rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors ${
+                      selectedFormat === fmt.key
+                        ? "border-[#8B5CF6]/50 bg-[#8B5CF6]/20 text-white"
+                        : "border-white/10 bg-[#0B0B0F] text-[#A1A1AA] hover:text-white"
+                    }`}
+                  >
+                    {fmt.label}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
+
           <div className="mt-4 whitespace-pre-wrap rounded-xl border border-white/[0.07] bg-[#0B0B0F] p-5 text-sm leading-relaxed text-white/90">
-            {q.complete_answer}
+            {displayedAnswer}
           </div>
         </section>
 
