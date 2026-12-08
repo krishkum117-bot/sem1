@@ -1,0 +1,35 @@
+{
+  "regulation": "SRMIST - 2026 Regulations",
+  "source_document": "EEE/WhatsApp Image 2026-12-04 at 6.48.14 PM.jpeg",
+  "total_marks": 100,
+  "duration_hours": 3,
+  "parts": [
+    {
+      "part": "PART A",
+      "type": "Short-answer questions",
+      "questions_to_answer": 10,
+      "total_questions": 10,
+      "marks_per_question": 2,
+      "total_marks": 20,
+      "choice_rule": "Answer all 10 questions"
+    },
+    {
+      "part": "PART B",
+      "type": "Focused-answer questions",
+      "questions_to_answer": 5,
+      "total_questions": 7,
+      "marks_per_question": 4,
+      "total_marks": 20,
+      "choice_rule": "Answer 5 out of 7 questions"
+    },
+    {
+      "part": "PART C",
+      "type": "Long-answer questions",
+      "questions_to_answer": 5,
+      "total_questions": 10,
+      "marks_per_question": 12,
+      "total_marks": 60,
+      "choice_rule": "Either-or choice (5 pairs, 1 from each unit)"
+    }
+  ]
+}
