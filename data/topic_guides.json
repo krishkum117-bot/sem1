@@ -2219,57 +2219,62 @@
     "subject": "EEE",
     "subject_slug": "eee",
     "unit_number": 1,
-    "unit_title": "DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)",
-    "topic": "DC Circuit Analysis & Network Theorems",
+    "unit_title": "Electric Circuit",
+    "topic": "DC Circuits: Sources, Transformation & Kirchhoff's Laws",
     "subtopics": [
-      "Equivalent resistance",
-      "Nodal analysis",
-      "Mesh analysis",
-      "Superposition theorem",
-      "Thevenin's theorem",
-      "Maximum power transfer theorem"
+      "Ideal & Practical DC Voltage/Current Sources",
+      "Source Transformation",
+      "Combination of DC Sources",
+      "KCL & KVL",
+      "Series & Parallel Network Reduction"
     ],
-    "teacher_source": "EEE Unit 1 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/EEE_Unit 1_Upto Kirchoffs Law.pptx (Slides 1\u201336) & Ref. Book Ch. 2",
     "teacher_excerpts": [
-      "4. Find the current through each resistor for the given circuit. 5. A RL circuit takes 10A and dissipates 1000 W when connected to a supply of 250 V, 25 Hz supply. Calculate (i) impedance (ii) resistance (iii) reactance (vi) power factor.",
-      "5. A RL circuit takes 10A and dissipates 1000 W when connected to a supply of 250 V, 25 Hz supply. Calculate (i) impedance (ii) resistance (iii) reactance (vi) power factor. 6. With a neat diagram explain the operation of PN junction diode and draw it\u2019s VI characteristics.",
-      "Calculate (i) impedance (ii) resistance (iii) reactance (vi) power factor. 6. With a neat diagram explain the operation of PN junction diode and draw it\u2019s VI characteristics. 7. Draw the circuit diagrams required to obtain the various characteristics of a JFET. Sketch the",
-      "7. Draw the circuit diagrams required to obtain the various characteristics of a JFET. Sketch the characteristic curves and explain each characteristic in detail. PART C \u2013 Answer Any ONE Question (1 x 10 = 10 Marks)"
+      "Ideal Voltage Source: Rint = 0, Vo = Vs. Practical Voltage Source: Vo = Vs \u2212 IL\u00b7Rint. A voltage source has internal resistance in series, whereas a current source has internal resistance in parallel."
     ],
     "sections": {
-      "what_is_this": "DC Circuit Analysis & Network Theorems is a core topic in Unit 1 (DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)) of EEE. Extracted from 21EES101T FT-II Question Papers (no lecture notes provided in EEE folder).",
-      "why_we_study": "Mastering DC Circuit Analysis & Network Theorems builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf).",
+      "what_is_this": "DC circuits use constant voltage or current sources connected to resistive elements. Source transformation converts a practical voltage source (Vs in series with Rint) into an equivalent current source (Is = Vs/Rint in parallel with Rint).",
+      "why_we_study": "Every circuit analysis technique\u2014Mesh, Nodal, and Thevenin\u2014relies on Kirchhoff's Laws and source reduction.",
       "basic_concepts": [
-        "Equivalent resistance: Key building block under DC Circuit Analysis & Network Theorems.",
-        "Nodal analysis: Key building block under DC Circuit Analysis & Network Theorems.",
-        "Mesh analysis: Key building block under DC Circuit Analysis & Network Theorems.",
-        "Superposition theorem: Key building block under DC Circuit Analysis & Network Theorems.",
-        "Thevenin's theorem: Key building block under DC Circuit Analysis & Network Theorems.",
-        "Maximum power transfer theorem: Key building block under DC Circuit Analysis & Network Theorems."
+        "Ideal Voltage Source: Rint = 0, constant terminal voltage Vo = Vs.",
+        "Practical Voltage Source: Vo = Vs \u2212 IL \u00b7 Rint.",
+        "Ideal Current Source: Rint = \u221e, constant current regardless of load.",
+        "KCL: Algebraic sum of currents meeting at a junction is zero (\u03a3I = 0).",
+        "KVL: Algebraic sum of voltages around any closed loop is zero (\u03a3V = 0)."
       ],
-      "detailed_explanation": "Extracted from 21EES101T FT-II Question Papers (no lecture notes provided in EEE folder). In your teacher's syllabus, DC Circuit Analysis & Network Theorems is structured around 6 essential subtopics: Equivalent resistance, Nodal analysis, Mesh analysis, Superposition theorem, Thevenin's theorem, Maximum power transfer theorem. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Fundamentals of DC sources, internal resistance, converting between voltage and current sources, and applying KCL (\u03a3I = 0 at a node) and KVL (\u03a3V = 0 in a closed loop).",
       "important_definitions": [
-        "Equivalent resistance: Core concept defined in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf) (EEE).",
-        "Nodal analysis: Core concept defined in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf) (EEE).",
-        "Mesh analysis: Core concept defined in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf) (EEE).",
-        "Superposition theorem: Core concept defined in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf) (EEE)."
+        "Kirchhoff's Current Law (KCL): The sum of currents entering a node equals the sum of currents leaving it.",
+        "Kirchhoff's Voltage Law (KVL): In any closed mesh, the algebraic sum of EMFs and potential drops is zero."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply DC Circuit Analysis & Network Theorems step by step using the subtopics (Equivalent resistance, Nodal analysis) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[DC Circuit Analysis & Network Theorems]\n  \u251c\u2500\u2500 Equivalent resistance\n  \u251c\u2500\u2500 Nodal analysis\n  \u251c\u2500\u2500 Mesh analysis\n  \u251c\u2500\u2500 Superposition theorem\n  \u251c\u2500\u2500 Thevenin's theorem\n  \u251c\u2500\u2500 Maximum power transfer theorem",
+      "important_formulas": [
+        "Vo = Vs \u2212 IL\u00b7Rint",
+        "Is = Vs / Rint",
+        "R_series = R1 + R2",
+        "1/R_parallel = 1/R1 + 1/R2",
+        "P = VI = I\u00b2R = V\u00b2/R"
+      ],
+      "step_by_step_derivation": [
+        "For a practical voltage source connected to RL: I = Vs / (Rint + RL).",
+        "Divide numerator and denominator by Rint: I = (Vs/Rint) \u00b7 [Rint / (Rint + RL)] = Is \u00b7 [Rint / (Rint + RL)], which is the current divider formula for a practical current source Is = Vs/Rint in parallel with Rint."
+      ],
+      "solved_example": "Convert a 12 V voltage source with 3 \u03a9 series resistance into a current source: Is = 12/3 = 4 A in parallel with 3 \u03a9.",
+      "diagram_ascii": "[Vs]\u2500\u2500[Rint]\u2500\u2500o A      <==>     (Is \u2191) || [Rint]\u2500\u2500o A\n             \u2500\u2500o B                          \u2500\u2500o B",
       "real_world_applications": [
-        "Practical engineering & academic use of DC Circuit Analysis & Network Theorems in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)."
+        "Battery modeling with internal resistance",
+        "DC power supply regulation",
+        "Sensor bridge circuits"
       ],
       "quick_revision_notes": [
-        "Remember the 6 pillars: Equivalent resistance, Nodal analysis, Mesh analysis, Superposition theorem, Thevenin's theorem, Maximum power transfer theorem.",
-        "Core takeaway: Extracted from 21EES101T FT-II Question Papers (no lecture notes provided in EEE folder).",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Ideal Voltage Source: Rint = 0, constant terminal voltage Vo = Vs.",
+        "Practical Voltage Source: Vo = Vs \u2212 IL \u00b7 Rint.",
+        "Ideal Current Source: Rint = \u221e, constant current regardless of load."
       ],
       "exam_ready_answers": {
-        "two_mark": "DC Circuit Analysis & Network Theorems: Extracted from 21EES101T FT-II Question Papers (no lecture notes provided in EEE folder). Key elements: Equivalent resistance, Nodal analysis, Mesh analysis.",
-        "four_mark": "1) Definition & Purpose: DC Circuit Analysis & Network Theorems is a core topic in Unit 1 (DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)) of EEE. Extracted from 21EES101T FT-II Question Papers (no lecture notes provided in EEE folder).\n2) Core Components: Equivalent resistance; Nodal analysis; Mesh analysis; Superposition theorem; Thevenin's theorem; Maximum power transfer theorem.\n3) Key Insight: Extracted from 21EES101T FT-II Question Papers (no lecture notes provided in EEE folder).",
-        "twelve_mark": "1. Introduction: DC Circuit Analysis & Network Theorems is a core topic in Unit 1 (DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)) of EEE. Extracted from 21EES101T FT-II Question Papers (no lecture notes provided in EEE folder).\n2. Core Concepts & Structure: Detailed breakdown of Equivalent resistance, Nodal analysis, Mesh analysis, Superposition theorem, Thevenin's theorem, Maximum power transfer theorem.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of DC Circuit Analysis & Network Theorems in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf).."
+        "two_mark": "DC Circuits: Sources, Transformation & Kirchhoff's Laws: Kirchhoff's Current Law (KCL): The sum of currents entering a node equals the sum of currents leaving it.",
+        "four_mark": "1) Definition & Principle: DC circuits use constant voltage or current sources connected to resistive elements. Source transformation converts a practical voltage source (Vs in series with Rint) into an equivalent current source (Is = Vs/Rint in parallel with Rint).\n2) Key Points: Ideal Voltage Source: Rint = 0, constant terminal voltage Vo = Vs.; Practical Voltage Source: Vo = Vs \u2212 IL \u00b7 Rint.; Ideal Current Source: Rint = \u221e, constant current regardless of load.",
+        "twelve_mark": "1. Introduction & Principle: DC circuits use constant voltage or current sources connected to resistive elements. Source transformation converts a practical voltage source (Vs in series with Rint) into an equivalent current source (Is = Vs/Rint in parallel with Rint).\n2. Construction / Core Concepts:\n- Ideal Voltage Source: Rint = 0, constant terminal voltage Vo = Vs.\n- Practical Voltage Source: Vo = Vs \u2212 IL \u00b7 Rint.\n- Ideal Current Source: Rint = \u221e, constant current regardless of load.\n- KCL: Algebraic sum of currents meeting at a junction is zero (\u03a3I = 0).\n- KVL: Algebraic sum of voltages around any closed loop is zero (\u03a3V = 0).\n3. Key Formulas: Vo = Vs \u2212 IL\u00b7Rint; Is = Vs / Rint; R_series = R1 + R2; 1/R_parallel = 1/R1 + 1/R2; P = VI = I\u00b2R = V\u00b2/R\n4. Derivation / Mechanism: For a practical voltage source connected to RL: I = Vs / (Rint + RL). -> Divide numerator and denominator by Rint: I = (Vs/Rint) \u00b7 [Rint / (Rint + RL)] = Is \u00b7 [Rint / (Rint + RL)], which is the current divider formula for a practical current source Is = Vs/Rint in parallel with Rint.\n5. Worked Example: Convert a 12 V voltage source with 3 \u03a9 series resistance into a current source: Is = 12/3 = 4 A in parallel with 3 \u03a9.\n6. Applications: Battery modeling with internal resistance, DC power supply regulation, Sensor bridge circuits."
       }
     }
   },
@@ -2278,50 +2283,175 @@
     "subject": "EEE",
     "subject_slug": "eee",
     "unit_number": 1,
-    "unit_title": "DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)",
-    "topic": "Single-Phase & Three-Phase AC Circuits",
+    "unit_title": "Electric Circuit",
+    "topic": "Mesh Current Analysis & Nodal Voltage Analysis",
     "subtopics": [
-      "RL, RC, Series RLC circuits",
-      "Impedance, power factor, real/reactive/apparent power",
-      "Star (Y) and Delta (\u0394) line-phase relations"
+      "Planar Mesh Identification",
+      "KVL Mesh Equations & Matrix Form [R][I]=[V]",
+      "Nodal Voltage Method using KCL"
     ],
-    "teacher_source": "EEE Unit 1 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/Unit 1 Mesh Analysis.pptx (Slides 1\u201335), OLD CT QP For Ref.pdf & Ref. Book Ch. 2.6\u20132.7",
     "teacher_excerpts": [
-      "1. For a three-phase delta connected system the line voltage is 230.9 V and line current is 15 A. Calculate the value of phase voltage and phase current. 2. Find the voltage across 10k\u2126 resistor.",
-      "Calculate the value of phase voltage and phase current. 2. Find the voltage across 10k\u2126 resistor. 3. Outline the construction diagram of p-channel enhancement MOSFET.",
-      "PART B \u2013 Answer Any THREE Questions (3 x 8 = 24Marks) 4. Find the current through each resistor for the given circuit. 5. A RL circuit takes 10A and dissipates 1000 W when connected to a supply of 250 V, 25 Hz supply.",
-      "Calculate (i) impedance (ii) resistance (iii) reactance (vi) power factor. 6. With a neat diagram explain the operation of PN junction diode and draw it\u2019s VI characteristics. 7. Draw the circuit diagrams required to obtain the various characteristics of a JFET. Sketch the"
+      "Mesh Analysis: A systematic method for finding circuit currents using Kirchhoff's Voltage Law (KVL). Assign one clockwise mesh current to each independent mesh and solve [R][I] = [V]."
     ],
     "sections": {
-      "what_is_this": "Single-Phase & Three-Phase AC Circuits is a core topic in Unit 1 (DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)) of EEE. Extracted from 21EES101T FT-II Question Papers.",
-      "why_we_study": "Mastering Single-Phase & Three-Phase AC Circuits builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf).",
+      "what_is_this": "Mesh analysis assigns clockwise loop currents and applies KVL; Nodal analysis assigns node voltages relative to a reference node and applies KCL.",
+      "why_we_study": "Reduces the number of simultaneous equations compared to branch-current methods and is heavily tested in 10\u201312 mark problems.",
       "basic_concepts": [
-        "RL, RC, Series RLC circuits: Key building block under Single-Phase & Three-Phase AC Circuits.",
-        "Impedance, power factor, real/reactive/apparent power: Key building block under Single-Phase & Three-Phase AC Circuits.",
-        "Star (Y) and Delta (\u0394) line-phase relations: Key building block under Single-Phase & Three-Phase AC Circuits."
+        "Mesh Analysis: Assign clockwise currents I1, I2, ...; write R\u00b7I = V.",
+        "Diagonal elements Rii are always positive; off-diagonal Rij are negative when both currents are clockwise.",
+        "Nodal Analysis: Choose a ground (0 V) reference node and write \u03a3(Vnode \u2212 Vadj)/R = Isource at each non-reference node."
       ],
-      "detailed_explanation": "Extracted from 21EES101T FT-II Question Papers. In your teacher's syllabus, Single-Phase & Three-Phase AC Circuits is structured around 3 essential subtopics: RL, RC, Series RLC circuits, Impedance, power factor, real/reactive/apparent power, Star (Y) and Delta (\u0394) line-phase relations. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Systematic methods to solve multi-loop and multi-node DC circuits using simultaneous linear equations.",
       "important_definitions": [
-        "RL, RC, Series RLC circuits: Core concept defined in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf) (EEE).",
-        "Impedance, power factor, real/reactive/apparent power: Core concept defined in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf) (EEE).",
-        "Star (Y) and Delta (\u0394) line-phase relations: Core concept defined in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf) (EEE)."
+        "Mesh: A closed loop in a planar circuit that contains no other loops inside it.",
+        "Node: A junction point where two or more circuit elements meet."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply Single-Phase & Three-Phase AC Circuits step by step using the subtopics (RL, RC, Series RLC circuits, Impedance, power factor, real/reactive/apparent power) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[Single-Phase & Three-Phase AC Circuits]\n  \u251c\u2500\u2500 RL, RC, Series RLC circuits\n  \u251c\u2500\u2500 Impedance, power factor, real/reactive/apparent power\n  \u251c\u2500\u2500 Star (Y) and Delta (\u0394) line-phase relations",
+      "important_formulas": [
+        "[R][I] = [V]",
+        "Mesh 1: I1\u00b7R1 + (I1 \u2212 I2)\u00b7R2 = V1",
+        "Nodal KCL: \u03a3 (Vk \u2212 Vj)/Rkj = I_in"
+      ],
+      "step_by_step_derivation": [
+        "Step 1: Assign clockwise mesh currents I1, I2.",
+        "Step 2: Write KVL for Mesh 1: +I1R1 + (I1\u2212I2)R2 \u2212 V1 = 0.",
+        "Step 3: Write KVL for Mesh 2: +I2R3 + V2 \u2212 (I1\u2212I2)R2 = 0.",
+        "Step 4: Solve simultaneously (or via Cramer's rule / matrix)."
+      ],
+      "solved_example": "From teacher's PPT (Slide 7): 7I1 \u2212 2I2 = 10 and \u22122I1 + 12I2 = \u221250 \u21d2 I1 = 0.25 A (CW), I2 = \u22124.125 A (4.125 A CCW).",
+      "diagram_ascii": "  +---[R1]---+---[R3]---+\n  |          |          |\n (V1)  I1-> [R2]  I2-> (V2)\n  |          |          |\n  +----------+----------+",
       "real_world_applications": [
-        "Practical engineering & academic use of Single-Phase & Three-Phase AC Circuits in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)."
+        "Wheatstone bridge current calculation",
+        "Multi-source power distribution networks",
+        "Circuit simulation (SPICE)"
       ],
       "quick_revision_notes": [
-        "Remember the 3 pillars: RL, RC, Series RLC circuits, Impedance, power factor, real/reactive/apparent power, Star (Y) and Delta (\u0394) line-phase relations.",
-        "Core takeaway: Extracted from 21EES101T FT-II Question Papers.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Mesh Analysis: Assign clockwise currents I1, I2, ...; write R\u00b7I = V.",
+        "Diagonal elements Rii are always positive; off-diagonal Rij are negative when both currents are clockwise.",
+        "Nodal Analysis: Choose a ground (0 V) reference node and write \u03a3(Vnode \u2212 Vadj)/R = Isource at each non-reference node."
       ],
       "exam_ready_answers": {
-        "two_mark": "Single-Phase & Three-Phase AC Circuits: Extracted from 21EES101T FT-II Question Papers. Key elements: RL, RC, Series RLC circuits, Impedance, power factor, real/reactive/apparent power, Star (Y) and Delta (\u0394) line-phase relations.",
-        "four_mark": "1) Definition & Purpose: Single-Phase & Three-Phase AC Circuits is a core topic in Unit 1 (DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)) of EEE. Extracted from 21EES101T FT-II Question Papers.\n2) Core Components: RL, RC, Series RLC circuits; Impedance, power factor, real/reactive/apparent power; Star (Y) and Delta (\u0394) line-phase relations.\n3) Key Insight: Extracted from 21EES101T FT-II Question Papers.",
-        "twelve_mark": "1. Introduction: Single-Phase & Three-Phase AC Circuits is a core topic in Unit 1 (DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf)) of EEE. Extracted from 21EES101T FT-II Question Papers.\n2. Core Concepts & Structure: Detailed breakdown of RL, RC, Series RLC circuits, Impedance, power factor, real/reactive/apparent power, Star (Y) and Delta (\u0394) line-phase relations.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of Single-Phase & Three-Phase AC Circuits in DC Circuits, Network Theorems & AC Circuits (Inferred from OLD CT QP For Ref.pdf).."
+        "two_mark": "Mesh Current Analysis & Nodal Voltage Analysis: Mesh: A closed loop in a planar circuit that contains no other loops inside it.",
+        "four_mark": "1) Definition & Principle: Mesh analysis assigns clockwise loop currents and applies KVL; Nodal analysis assigns node voltages relative to a reference node and applies KCL.\n2) Key Points: Mesh Analysis: Assign clockwise currents I1, I2, ...; write R\u00b7I = V.; Diagonal elements Rii are always positive; off-diagonal Rij are negative when both currents are clockwise.; Nodal Analysis: Choose a ground (0 V) reference node and write \u03a3(Vnode \u2212 Vadj)/R = Isource at each non-reference node.",
+        "twelve_mark": "1. Introduction & Principle: Mesh analysis assigns clockwise loop currents and applies KVL; Nodal analysis assigns node voltages relative to a reference node and applies KCL.\n2. Construction / Core Concepts:\n- Mesh Analysis: Assign clockwise currents I1, I2, ...; write R\u00b7I = V.\n- Diagonal elements Rii are always positive; off-diagonal Rij are negative when both currents are clockwise.\n- Nodal Analysis: Choose a ground (0 V) reference node and write \u03a3(Vnode \u2212 Vadj)/R = Isource at each non-reference node.\n3. Key Formulas: [R][I] = [V]; Mesh 1: I1\u00b7R1 + (I1 \u2212 I2)\u00b7R2 = V1; Nodal KCL: \u03a3 (Vk \u2212 Vj)/Rkj = I_in\n4. Derivation / Mechanism: Step 1: Assign clockwise mesh currents I1, I2. -> Step 2: Write KVL for Mesh 1: +I1R1 + (I1\u2212I2)R2 \u2212 V1 = 0. -> Step 3: Write KVL for Mesh 2: +I2R3 + V2 \u2212 (I1\u2212I2)R2 = 0. -> Step 4: Solve simultaneously (or via Cramer's rule / matrix).\n5. Worked Example: From teacher's PPT (Slide 7): 7I1 \u2212 2I2 = 10 and \u22122I1 + 12I2 = \u221250 \u21d2 I1 = 0.25 A (CW), I2 = \u22124.125 A (4.125 A CCW).\n6. Applications: Wheatstone bridge current calculation, Multi-source power distribution networks, Circuit simulation (SPICE)."
+      }
+    }
+  },
+  "EEE-U1-T3": {
+    "topic_id": "EEE-U1-T3",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 1,
+    "unit_title": "Electric Circuit",
+    "topic": "AC Fundamentals & Single-Phase Series RL, RC, RLC Circuits",
+    "subtopics": [
+      "Sine Wave RMS, Average, Form Factor & Peak Factor",
+      "Pure R, L, C Behaviour",
+      "Series RL, RC, RLC Impedance, Phasor Diagram & Power"
+    ],
+    "source_origin": "REF-BOOK + TEACHER-QP",
+    "teacher_source": "OLD CT QP For Ref.pdf (Pages 1\u20134) & S.K. Bhattacharya Ref. Book Ch. 3",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "Single-phase AC circuits have voltages and currents that vary sinusoidally with time. Impedance Z = R + j(XL \u2212 XC) governs current magnitude and phase angle \u03c6.",
+      "why_we_study": "Domestic and industrial power systems operate on AC; calculating power factor and reactive power is essential for efficiency.",
+      "basic_concepts": [
+        "Sine wave: Vrms = Vm/\u221a2 \u2248 0.707 Vm; Vavg (half-cycle) = 2Vm/\u03c0 \u2248 0.637 Vm.",
+        "Form Factor = RMS / Average = 1.11; Peak Factor = Max / RMS = 1.414.",
+        "Inductive reactance XL = 2\u03c0fL (current lags voltage by 90\u00b0); Capacitive reactance XC = 1/(2\u03c0fC) (current leads by 90\u00b0).",
+        "Impedance Z = \u221a(R\u00b2 + (XL \u2212 XC)\u00b2), Power Factor = R/Z = cos \u03c6."
+      ],
+      "detailed_explanation": "Analysis of sinusoidal alternating quantities, inductive/capacitive reactance, impedance Z, power factor cos \u03c6, and real/reactive/apparent power.",
+      "important_definitions": [
+        "RMS Value: The steady DC value that produces the same heating effect in a given resistor over one complete cycle.",
+        "Power Factor: Cosine of the phase angle between voltage and current (cos \u03c6 = P / S)."
+      ],
+      "important_formulas": [
+        "Vrms = Vm/\u221a2",
+        "XL = 2\u03c0fL",
+        "XC = 1/(2\u03c0fC)",
+        "Z = \u221a(R\u00b2 + (XL \u2212 XC)\u00b2)",
+        "P = V\u00b7I\u00b7cos \u03c6",
+        "Q = V\u00b7I\u00b7sin \u03c6",
+        "S = V\u00b7I"
+      ],
+      "step_by_step_derivation": [
+        "In a series RLC circuit: VR = I\u00b7R (in phase), VL = I\u00b7XL (leads I by 90\u00b0), VC = I\u00b7XC (lags I by 90\u00b0).",
+        "Phasor sum: V = \u221a(VR\u00b2 + (VL \u2212 VC)\u00b2) = I \u00b7 \u221a(R\u00b2 + (XL \u2212 XC)\u00b2), hence Z = \u221a(R\u00b2 + (XL \u2212 XC)\u00b2)."
+      ],
+      "solved_example": "R = 12 \u03a9, L = 150 mH, C = 100 \u03bcF at 100 V, 50 Hz: XL = 47.12 \u03a9, XC = 31.83 \u03a9, Z = \u221a(12\u00b2 + 15.29\u00b2) = 19.44 \u03a9, I = 100/19.44 = 5.14 A, pf = 12/19.44 = 0.617 lagging.",
+      "diagram_ascii": "      VL (leads by 90\u00b0)\n       ^\n       |   / V\n       |  / \u03c6\n       +--------> VR (in phase with I)\n       |\n       v VC (lags by 90\u00b0)",
+      "real_world_applications": [
+        "AC motor drives",
+        "Power factor correction capacitors",
+        "Audio crossover filters"
+      ],
+      "quick_revision_notes": [
+        "Sine wave: Vrms = Vm/\u221a2 \u2248 0.707 Vm; Vavg (half-cycle) = 2Vm/\u03c0 \u2248 0.637 Vm.",
+        "Form Factor = RMS / Average = 1.11; Peak Factor = Max / RMS = 1.414.",
+        "Inductive reactance XL = 2\u03c0fL (current lags voltage by 90\u00b0); Capacitive reactance XC = 1/(2\u03c0fC) (current leads by 90\u00b0)."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "AC Fundamentals & Single-Phase Series RL, RC, RLC Circuits: RMS Value: The steady DC value that produces the same heating effect in a given resistor over one complete cycle.",
+        "four_mark": "1) Definition & Principle: Single-phase AC circuits have voltages and currents that vary sinusoidally with time. Impedance Z = R + j(XL \u2212 XC) governs current magnitude and phase angle \u03c6.\n2) Key Points: Sine wave: Vrms = Vm/\u221a2 \u2248 0.707 Vm; Vavg (half-cycle) = 2Vm/\u03c0 \u2248 0.637 Vm.; Form Factor = RMS / Average = 1.11; Peak Factor = Max / RMS = 1.414.; Inductive reactance XL = 2\u03c0fL (current lags voltage by 90\u00b0); Capacitive reactance XC = 1/(2\u03c0fC) (current leads by 90\u00b0).",
+        "twelve_mark": "1. Introduction & Principle: Single-phase AC circuits have voltages and currents that vary sinusoidally with time. Impedance Z = R + j(XL \u2212 XC) governs current magnitude and phase angle \u03c6.\n2. Construction / Core Concepts:\n- Sine wave: Vrms = Vm/\u221a2 \u2248 0.707 Vm; Vavg (half-cycle) = 2Vm/\u03c0 \u2248 0.637 Vm.\n- Form Factor = RMS / Average = 1.11; Peak Factor = Max / RMS = 1.414.\n- Inductive reactance XL = 2\u03c0fL (current lags voltage by 90\u00b0); Capacitive reactance XC = 1/(2\u03c0fC) (current leads by 90\u00b0).\n- Impedance Z = \u221a(R\u00b2 + (XL \u2212 XC)\u00b2), Power Factor = R/Z = cos \u03c6.\n3. Key Formulas: Vrms = Vm/\u221a2; XL = 2\u03c0fL; XC = 1/(2\u03c0fC); Z = \u221a(R\u00b2 + (XL \u2212 XC)\u00b2); P = V\u00b7I\u00b7cos \u03c6; Q = V\u00b7I\u00b7sin \u03c6; S = V\u00b7I\n4. Derivation / Mechanism: In a series RLC circuit: VR = I\u00b7R (in phase), VL = I\u00b7XL (leads I by 90\u00b0), VC = I\u00b7XC (lags I by 90\u00b0). -> Phasor sum: V = \u221a(VR\u00b2 + (VL \u2212 VC)\u00b2) = I \u00b7 \u221a(R\u00b2 + (XL \u2212 XC)\u00b2), hence Z = \u221a(R\u00b2 + (XL \u2212 XC)\u00b2).\n5. Worked Example: R = 12 \u03a9, L = 150 mH, C = 100 \u03bcF at 100 V, 50 Hz: XL = 47.12 \u03a9, XC = 31.83 \u03a9, Z = \u221a(12\u00b2 + 15.29\u00b2) = 19.44 \u03a9, I = 100/19.44 = 5.14 A, pf = 12/19.44 = 0.617 lagging.\n6. Applications: AC motor drives, Power factor correction capacitors, Audio crossover filters."
+      }
+    }
+  },
+  "EEE-U1-T4": {
+    "topic_id": "EEE-U1-T4",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 1,
+    "unit_title": "Electric Circuit",
+    "topic": "Three-Phase AC Systems (Star & Delta Connections)",
+    "subtopics": [
+      "Balanced 3-Phase System",
+      "Star (Y) Line-Phase Relations",
+      "Delta (\u0394) Line-Phase Relations",
+      "3-Phase Power"
+    ],
+    "source_origin": "REF-BOOK + TEACHER-QP",
+    "teacher_source": "OLD CT QP For Ref.pdf (Pages 1\u20134) & S.K. Bhattacharya Ref. Book Ch. 4",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "In Star (Y), line current equals phase current (IL = Iph) and line voltage is \u221a3 times phase voltage (VL = \u221a3 Vph). In Delta (\u0394), VL = Vph and IL = \u221a3 Iph.",
+      "why_we_study": "Three-phase power is standard for power transmission and industrial motors because it delivers constant instantaneous power with less conductor material.",
+      "basic_concepts": [
+        "Star (Y): Has a neutral point; VL = \u221a3 Vph (leads Vph by 30\u00b0); IL = Iph.",
+        "Delta (\u0394): Closed mesh; VL = Vph; IL = \u221a3 Iph (lags Iph by 30\u00b0).",
+        "Total 3-phase active power in both connections: P = \u221a3 \u00b7 VL \u00b7 IL \u00b7 cos \u03c6."
+      ],
+      "detailed_explanation": "Three-phase systems use three equal sinusoidal voltages displaced by 120\u00b0 and connected in Star (Y) or Delta (\u0394).",
+      "important_definitions": [
+        "Line Voltage (VL): Potential difference between any two line conductors.",
+        "Phase Voltage (Vph): Potential difference across a single winding/phase."
+      ],
+      "important_formulas": [
+        "Star: VL = \u221a3 Vph, IL = Iph",
+        "Delta: VL = Vph, IL = \u221a3 Iph",
+        "P = \u221a3 VL IL cos \u03c6"
+      ],
+      "step_by_step_derivation": [
+        "In Star connection, VRY = VR \u2212 VY. Since VR and VY are equal in magnitude (Vph) and 120\u00b0 apart, VRY = 2\u00b7Vph\u00b7cos(30\u00b0) = \u221a3\u00b7Vph."
+      ],
+      "solved_example": "For a 3-phase Delta system with VL = 230.9 V and IL = 15 A: Vph = 230.9 V, Iph = 15/\u221a3 = 8.66 A.",
+      "diagram_ascii": "Star (Y):       R           Delta (\u0394):   R---Z---Y\n                |                         \\     /\n            Z_R | Z_Y                      Z   Z\n               / \\                          \\ /\n              Y   B                          B",
+      "real_world_applications": [
+        "National power grid transmission",
+        "Industrial 3-phase induction motors",
+        "Commercial building power distribution"
+      ],
+      "quick_revision_notes": [
+        "Star (Y): Has a neutral point; VL = \u221a3 Vph (leads Vph by 30\u00b0); IL = Iph.",
+        "Delta (\u0394): Closed mesh; VL = Vph; IL = \u221a3 Iph (lags Iph by 30\u00b0).",
+        "Total 3-phase active power in both connections: P = \u221a3 \u00b7 VL \u00b7 IL \u00b7 cos \u03c6."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "Three-Phase AC Systems (Star & Delta Connections): Line Voltage (VL): Potential difference between any two line conductors.",
+        "four_mark": "1) Definition & Principle: In Star (Y), line current equals phase current (IL = Iph) and line voltage is \u221a3 times phase voltage (VL = \u221a3 Vph). In Delta (\u0394), VL = Vph and IL = \u221a3 Iph.\n2) Key Points: Star (Y): Has a neutral point; VL = \u221a3 Vph (leads Vph by 30\u00b0); IL = Iph.; Delta (\u0394): Closed mesh; VL = Vph; IL = \u221a3 Iph (lags Iph by 30\u00b0).; Total 3-phase active power in both connections: P = \u221a3 \u00b7 VL \u00b7 IL \u00b7 cos \u03c6.",
+        "twelve_mark": "1. Introduction & Principle: In Star (Y), line current equals phase current (IL = Iph) and line voltage is \u221a3 times phase voltage (VL = \u221a3 Vph). In Delta (\u0394), VL = Vph and IL = \u221a3 Iph.\n2. Construction / Core Concepts:\n- Star (Y): Has a neutral point; VL = \u221a3 Vph (leads Vph by 30\u00b0); IL = Iph.\n- Delta (\u0394): Closed mesh; VL = Vph; IL = \u221a3 Iph (lags Iph by 30\u00b0).\n- Total 3-phase active power in both connections: P = \u221a3 \u00b7 VL \u00b7 IL \u00b7 cos \u03c6.\n3. Key Formulas: Star: VL = \u221a3 Vph, IL = Iph; Delta: VL = Vph, IL = \u221a3 Iph; P = \u221a3 VL IL cos \u03c6\n4. Derivation / Mechanism: In Star connection, VRY = VR \u2212 VY. Since VR and VY are equal in magnitude (Vph) and 120\u00b0 apart, VRY = 2\u00b7Vph\u00b7cos(30\u00b0) = \u221a3\u00b7Vph.\n5. Worked Example: For a 3-phase Delta system with VL = 230.9 V and IL = 15 A: Vph = 230.9 V, Iph = 15/\u221a3 = 8.66 A.\n6. Applications: National power grid transmission, Industrial 3-phase induction motors, Commercial building power distribution."
       }
     }
   },
@@ -2330,50 +2460,55 @@
     "subject": "EEE",
     "subject_slug": "eee",
     "unit_number": 2,
-    "unit_title": "Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)",
-    "topic": "PN Junction Diode & Rectifiers",
+    "unit_title": "Analog Electronics & Integrated Circuits",
+    "topic": "PN Junction Diode, Zener Diode, Rectifiers & Clippers",
     "subtopics": [
-      "PN junction V-I characteristics & applications",
-      "Half-wave rectifier RMS & average DC value",
-      "Full-wave bridge rectifier"
+      "PN Junction Construction & V-I Characteristics",
+      "Zener Diode Voltage Regulation",
+      "Half-Wave & Full-Wave Bridge Rectifiers",
+      "Diode Clippers"
     ],
-    "teacher_source": "EEE Unit 2 Study Resource",
-    "teacher_excerpts": [
-      "6. With a neat diagram explain the operation of PN junction diode and draw it\u2019s VI characteristics. 7. Draw the circuit diagrams required to obtain the various characteristics of a JFET. Sketch the characteristic curves and explain each characteristic in detail.",
-      "7. Draw the circuit diagrams required to obtain the various characteristics of a JFET. Sketch the characteristic curves and explain each characteristic in detail. PART C \u2013 Answer Any ONE Question (1 x 10 = 10 Marks)",
-      "3. Draw the drain characteristics of MOSFET in enhancement and depletion modes. PART B \u2013 Answer any three (3 x 8 = 24 Marks) 4. Explain the Common Base (CB) configuration of a BJT with neat circuit diagram and discuss its input",
-      "and output characteristics in detail. 5. In the circuit shown in Figure determine the mesh currents i1, i2, i3. 6. i) Derive the relation between phase and line parameters of a star connected balanced three phase"
-    ],
+    "source_origin": "REF-BOOK + TEACHER-QP",
+    "teacher_source": "OLD CT QP For Ref.pdf, Additional Practice Problems.pdf & Ref. Book Ch. 14\u201315",
+    "teacher_excerpts": [],
     "sections": {
-      "what_is_this": "PN Junction Diode & Rectifiers is a core topic in Unit 2 (Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)) of EEE. Extracted from OLD CT QP & Additional Practice Problems.",
-      "why_we_study": "Mastering PN Junction Diode & Rectifiers builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems).",
+      "what_is_this": "A PN junction diode conducts current easily in forward bias (above ~0.7 V for Si) and blocks current in reverse bias. A Zener diode operates safely in reverse breakdown to regulate voltage.",
+      "why_we_study": "Every electronic gadget runs on DC, while wall outlets supply AC; diodes and rectifiers perform that conversion.",
       "basic_concepts": [
-        "PN junction V-I characteristics & applications: Key building block under PN Junction Diode & Rectifiers.",
-        "Half-wave rectifier RMS & average DC value: Key building block under PN Junction Diode & Rectifiers.",
-        "Full-wave bridge rectifier: Key building block under PN Junction Diode & Rectifiers."
+        "Forward Bias: P connected to +, N to \u2212; depletion width shrinks, current flows above cut-in voltage (0.7 V Si, 0.3 V Ge).",
+        "Reverse Bias: Depletion width widens; tiny reverse saturation current.",
+        "Half-Wave Rectifier: Vdc = Vm/\u03c0, Vrms = Vm/2.",
+        "Full-Wave Bridge Rectifier: 4 diodes, conducts both half cycles, Vdc = 2Vm/\u03c0, Vrms = Vm/\u221a2."
       ],
-      "detailed_explanation": "Extracted from OLD CT QP & Additional Practice Problems. In your teacher's syllabus, PN Junction Diode & Rectifiers is structured around 3 essential subtopics: PN junction V-I characteristics & applications, Half-wave rectifier RMS & average DC value, Full-wave bridge rectifier. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Operation of PN junction and Zener diodes, and their use in converting AC to DC (rectifiers) and shaping waveforms (clippers).",
       "important_definitions": [
-        "PN junction V-I characteristics & applications: Core concept defined in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems) (EEE).",
-        "Half-wave rectifier RMS & average DC value: Core concept defined in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems) (EEE).",
-        "Full-wave bridge rectifier: Core concept defined in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems) (EEE)."
+        "Rectifier: A circuit that converts alternating current (AC) into pulsating direct current (DC).",
+        "Zener Breakdown: Sharp increase in reverse current at a fixed Zener voltage VZ used for voltage regulation."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply PN Junction Diode & Rectifiers step by step using the subtopics (PN junction V-I characteristics & applications, Half-wave rectifier RMS & average DC value) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[PN Junction Diode & Rectifiers]\n  \u251c\u2500\u2500 PN junction V-I characteristics & applications\n  \u251c\u2500\u2500 Half-wave rectifier RMS & average DC value\n  \u251c\u2500\u2500 Full-wave bridge rectifier",
+      "important_formulas": [
+        "Half-wave: Idc = Im/\u03c0, Irms = Im/2",
+        "Full-wave: Idc = 2Im/\u03c0, Irms = Im/\u221a2"
+      ],
+      "step_by_step_derivation": [
+        "Half-wave average: Idc = (1/2\u03c0) \u222b[0..\u03c0] Im sin \u03b8 d\u03b8 = Im/\u03c0.",
+        "Half-wave RMS: Irms = \u221a[(1/2\u03c0) \u222b[0..\u03c0] Im\u00b2 sin\u00b2\u03b8 d\u03b8] = Im/2."
+      ],
+      "solved_example": "For a half-wave rectifier with Vm = 10 V: Vdc = 10/\u03c0 = 3.18 V and Vrms = 10/2 = 5 V.",
+      "diagram_ascii": "AC Input \u2500\u2500\u25b6 [4-Diode Bridge] \u2500\u2500\u25b6 Pulsating DC \u2500\u2500\u25b6 [Capacitor Filter] \u2500\u2500\u25b6 Smooth DC",
       "real_world_applications": [
-        "Practical engineering & academic use of PN Junction Diode & Rectifiers in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)."
+        "DC power adapters & phone chargers",
+        "Voltage regulators (Zener)",
+        "Waveform protection (clippers)"
       ],
       "quick_revision_notes": [
-        "Remember the 3 pillars: PN junction V-I characteristics & applications, Half-wave rectifier RMS & average DC value, Full-wave bridge rectifier.",
-        "Core takeaway: Extracted from OLD CT QP & Additional Practice Problems.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Forward Bias: P connected to +, N to \u2212; depletion width shrinks, current flows above cut-in voltage (0.7 V Si, 0.3 V Ge).",
+        "Reverse Bias: Depletion width widens; tiny reverse saturation current.",
+        "Half-Wave Rectifier: Vdc = Vm/\u03c0, Vrms = Vm/2."
       ],
       "exam_ready_answers": {
-        "two_mark": "PN Junction Diode & Rectifiers: Extracted from OLD CT QP & Additional Practice Problems. Key elements: PN junction V-I characteristics & applications, Half-wave rectifier RMS & average DC value, Full-wave bridge rectifier.",
-        "four_mark": "1) Definition & Purpose: PN Junction Diode & Rectifiers is a core topic in Unit 2 (Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)) of EEE. Extracted from OLD CT QP & Additional Practice Problems.\n2) Core Components: PN junction V-I characteristics & applications; Half-wave rectifier RMS & average DC value; Full-wave bridge rectifier.\n3) Key Insight: Extracted from OLD CT QP & Additional Practice Problems.",
-        "twelve_mark": "1. Introduction: PN Junction Diode & Rectifiers is a core topic in Unit 2 (Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)) of EEE. Extracted from OLD CT QP & Additional Practice Problems.\n2. Core Concepts & Structure: Detailed breakdown of PN junction V-I characteristics & applications, Half-wave rectifier RMS & average DC value, Full-wave bridge rectifier.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of PN Junction Diode & Rectifiers in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems).."
+        "two_mark": "PN Junction Diode, Zener Diode, Rectifiers & Clippers: Rectifier: A circuit that converts alternating current (AC) into pulsating direct current (DC).",
+        "four_mark": "1) Definition & Principle: A PN junction diode conducts current easily in forward bias (above ~0.7 V for Si) and blocks current in reverse bias. A Zener diode operates safely in reverse breakdown to regulate voltage.\n2) Key Points: Forward Bias: P connected to +, N to \u2212; depletion width shrinks, current flows above cut-in voltage (0.7 V Si, 0.3 V Ge).; Reverse Bias: Depletion width widens; tiny reverse saturation current.; Half-Wave Rectifier: Vdc = Vm/\u03c0, Vrms = Vm/2.",
+        "twelve_mark": "1. Introduction & Principle: A PN junction diode conducts current easily in forward bias (above ~0.7 V for Si) and blocks current in reverse bias. A Zener diode operates safely in reverse breakdown to regulate voltage.\n2. Construction / Core Concepts:\n- Forward Bias: P connected to +, N to \u2212; depletion width shrinks, current flows above cut-in voltage (0.7 V Si, 0.3 V Ge).\n- Reverse Bias: Depletion width widens; tiny reverse saturation current.\n- Half-Wave Rectifier: Vdc = Vm/\u03c0, Vrms = Vm/2.\n- Full-Wave Bridge Rectifier: 4 diodes, conducts both half cycles, Vdc = 2Vm/\u03c0, Vrms = Vm/\u221a2.\n3. Key Formulas: Half-wave: Idc = Im/\u03c0, Irms = Im/2; Full-wave: Idc = 2Im/\u03c0, Irms = Im/\u221a2\n4. Derivation / Mechanism: Half-wave average: Idc = (1/2\u03c0) \u222b[0..\u03c0] Im sin \u03b8 d\u03b8 = Im/\u03c0. -> Half-wave RMS: Irms = \u221a[(1/2\u03c0) \u222b[0..\u03c0] Im\u00b2 sin\u00b2\u03b8 d\u03b8] = Im/2.\n5. Worked Example: For a half-wave rectifier with Vm = 10 V: Vdc = 10/\u03c0 = 3.18 V and Vrms = 10/2 = 5 V.\n6. Applications: DC power adapters & phone chargers, Voltage regulators (Zener), Waveform protection (clippers)."
       }
     }
   },
@@ -2382,53 +2517,223 @@
     "subject": "EEE",
     "subject_slug": "eee",
     "unit_number": 2,
-    "unit_title": "Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)",
-    "topic": "BJT, JFET, MOSFET & SCR",
+    "unit_title": "Analog Electronics & Integrated Circuits",
+    "topic": "Bipolar Junction Transistor (BJT): Structure, Biasing & CB/CE Characteristics",
     "subtopics": [
-      "BJT CB, CE, CC configurations & characteristics",
-      "JFET construction, working & characteristics",
-      "MOSFET enhancement & depletion modes",
-      "SCR construction, working & V-I characteristics"
+      "NPN & PNP Structure & Working",
+      "Biasing Techniques",
+      "Common Base (CB) & Common Emitter (CE) Input/Output Characteristics",
+      "Active, Cutoff & Saturation Regions"
     ],
-    "teacher_source": "EEE Unit 2 Study Resource",
-    "teacher_excerpts": [
-      "3. Outline the construction diagram of p-channel enhancement MOSFET. PART B \u2013 Answer Any THREE Questions (3 x 8 = 24Marks) 4. Find the current through each resistor for the given circuit.",
-      "6. With a neat diagram explain the operation of PN junction diode and draw it\u2019s VI characteristics. 7. Draw the circuit diagrams required to obtain the various characteristics of a JFET. Sketch the characteristic curves and explain each characteristic in detail.",
-      "7. Draw the circuit diagrams required to obtain the various characteristics of a JFET. Sketch the characteristic curves and explain each characteristic in detail. PART C \u2013 Answer Any ONE Question (1 x 10 = 10 Marks)",
-      "3. Draw the drain characteristics of MOSFET in enhancement and depletion modes. PART B \u2013 Answer any three (3 x 8 = 24 Marks) 4. Explain the Common Base (CB) configuration of a BJT with neat circuit diagram and discuss its input"
-    ],
+    "source_origin": "REF-BOOK + TEACHER-QP",
+    "teacher_source": "OLD CT QP For Ref.pdf (Pages 2\u20134), Additional Practice Problems.pdf & Ref. Book Ch. 14.7",
+    "teacher_excerpts": [],
     "sections": {
-      "what_is_this": "BJT, JFET, MOSFET & SCR is a core topic in Unit 2 (Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)) of EEE. Extracted from OLD CT QP & Additional Practice Problems.",
-      "why_we_study": "Mastering BJT, JFET, MOSFET & SCR builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems).",
+      "what_is_this": "A BJT consists of two back-to-back PN junctions (NPN or PNP). A small base current IB controls a much larger collector current IC = \u03b2\u00b7IB.",
+      "why_we_study": "BJTs are fundamental building blocks for analog amplifiers and digital switching circuits.",
       "basic_concepts": [
-        "BJT CB, CE, CC configurations & characteristics: Key building block under BJT, JFET, MOSFET & SCR.",
-        "JFET construction, working & characteristics: Key building block under BJT, JFET, MOSFET & SCR.",
-        "MOSFET enhancement & depletion modes: Key building block under BJT, JFET, MOSFET & SCR.",
-        "SCR construction, working & V-I characteristics: Key building block under BJT, JFET, MOSFET & SCR."
+        "Active Region (Amplifier): Emitter-Base forward biased, Collector-Base reverse biased.",
+        "Cutoff Region (OFF switch): Both junctions reverse biased.",
+        "Saturation Region (ON switch): Both junctions forward biased.",
+        "CE Configuration: High current gain (\u03b2 = IC/IB), high voltage & power gain, 180\u00b0 phase shift."
       ],
-      "detailed_explanation": "Extracted from OLD CT QP & Additional Practice Problems. In your teacher's syllabus, BJT, JFET, MOSFET & SCR is structured around 4 essential subtopics: BJT CB, CE, CC configurations & characteristics, JFET construction, working & characteristics, MOSFET enhancement & depletion modes, SCR construction, working & V-I characteristics. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Current-controlled three-terminal semiconductor device (Emitter, Base, Collector) used for amplification and switching.",
       "important_definitions": [
-        "BJT CB, CE, CC configurations & characteristics: Core concept defined in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems) (EEE).",
-        "JFET construction, working & characteristics: Core concept defined in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems) (EEE).",
-        "MOSFET enhancement & depletion modes: Core concept defined in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems) (EEE).",
-        "SCR construction, working & V-I characteristics: Core concept defined in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems) (EEE)."
+        "Current Gain \u03b1 (CB): \u03b1 = IC / IE (< 1).",
+        "Current Gain \u03b2 (CE): \u03b2 = IC / IB, related by \u03b2 = \u03b1 / (1 \u2212 \u03b1)."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply BJT, JFET, MOSFET & SCR step by step using the subtopics (BJT CB, CE, CC configurations & characteristics, JFET construction, working & characteristics) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[BJT, JFET, MOSFET & SCR]\n  \u251c\u2500\u2500 BJT CB, CE, CC configurations & characteristics\n  \u251c\u2500\u2500 JFET construction, working & characteristics\n  \u251c\u2500\u2500 MOSFET enhancement & depletion modes\n  \u251c\u2500\u2500 SCR construction, working & V-I characteristics",
+      "important_formulas": [
+        "IE = IB + IC",
+        "IC = \u03b2\u00b7IB",
+        "\u03b1 = IC/IE",
+        "\u03b2 = \u03b1 / (1 \u2212 \u03b1)"
+      ],
+      "step_by_step_derivation": [
+        "From IE = IB + IC, divide by IC: IE/IC = IB/IC + 1 \u21d2 1/\u03b1 = 1/\u03b2 + 1 \u21d2 \u03b2 = \u03b1 / (1 \u2212 \u03b1)."
+      ],
+      "solved_example": "If \u03b1 = 0.98, then \u03b2 = 0.98 / (1 \u2212 0.98) = 49. For IB = 20 \u03bcA, IC = 49 \u00d7 20 \u03bcA = 0.98 mA.",
+      "diagram_ascii": "      C (Collector)\n      |\n  B --|  NPN BJT (Active: E-B fwd, C-B rev)\n      |\u2198\n      E (Emitter)",
       "real_world_applications": [
-        "Practical engineering & academic use of BJT, JFET, MOSFET & SCR in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)."
+        "Audio & signal amplifiers",
+        "Transistor switching drivers",
+        "Logic gates"
       ],
       "quick_revision_notes": [
-        "Remember the 4 pillars: BJT CB, CE, CC configurations & characteristics, JFET construction, working & characteristics, MOSFET enhancement & depletion modes, SCR construction, working & V-I characteristics.",
-        "Core takeaway: Extracted from OLD CT QP & Additional Practice Problems.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Active Region (Amplifier): Emitter-Base forward biased, Collector-Base reverse biased.",
+        "Cutoff Region (OFF switch): Both junctions reverse biased.",
+        "Saturation Region (ON switch): Both junctions forward biased."
       ],
       "exam_ready_answers": {
-        "two_mark": "BJT, JFET, MOSFET & SCR: Extracted from OLD CT QP & Additional Practice Problems. Key elements: BJT CB, CE, CC configurations & characteristics, JFET construction, working & characteristics, MOSFET enhancement & depletion modes.",
-        "four_mark": "1) Definition & Purpose: BJT, JFET, MOSFET & SCR is a core topic in Unit 2 (Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)) of EEE. Extracted from OLD CT QP & Additional Practice Problems.\n2) Core Components: BJT CB, CE, CC configurations & characteristics; JFET construction, working & characteristics; MOSFET enhancement & depletion modes; SCR construction, working & V-I characteristics.\n3) Key Insight: Extracted from OLD CT QP & Additional Practice Problems.",
-        "twelve_mark": "1. Introduction: BJT, JFET, MOSFET & SCR is a core topic in Unit 2 (Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems)) of EEE. Extracted from OLD CT QP & Additional Practice Problems.\n2. Core Concepts & Structure: Detailed breakdown of BJT CB, CE, CC configurations & characteristics, JFET construction, working & characteristics, MOSFET enhancement & depletion modes, SCR construction, working & V-I characteristics.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of BJT, JFET, MOSFET & SCR in Semiconductor Devices & Circuits (Inferred from OLD CT QP For Ref.pdf & Additional Practice Problems).."
+        "two_mark": "Bipolar Junction Transistor (BJT): Structure, Biasing & CB/CE Characteristics: Current Gain \u03b1 (CB): \u03b1 = IC / IE (< 1).",
+        "four_mark": "1) Definition & Principle: A BJT consists of two back-to-back PN junctions (NPN or PNP). A small base current IB controls a much larger collector current IC = \u03b2\u00b7IB.\n2) Key Points: Active Region (Amplifier): Emitter-Base forward biased, Collector-Base reverse biased.; Cutoff Region (OFF switch): Both junctions reverse biased.; Saturation Region (ON switch): Both junctions forward biased.",
+        "twelve_mark": "1. Introduction & Principle: A BJT consists of two back-to-back PN junctions (NPN or PNP). A small base current IB controls a much larger collector current IC = \u03b2\u00b7IB.\n2. Construction / Core Concepts:\n- Active Region (Amplifier): Emitter-Base forward biased, Collector-Base reverse biased.\n- Cutoff Region (OFF switch): Both junctions reverse biased.\n- Saturation Region (ON switch): Both junctions forward biased.\n- CE Configuration: High current gain (\u03b2 = IC/IB), high voltage & power gain, 180\u00b0 phase shift.\n3. Key Formulas: IE = IB + IC; IC = \u03b2\u00b7IB; \u03b1 = IC/IE; \u03b2 = \u03b1 / (1 \u2212 \u03b1)\n4. Derivation / Mechanism: From IE = IB + IC, divide by IC: IE/IC = IB/IC + 1 \u21d2 1/\u03b1 = 1/\u03b2 + 1 \u21d2 \u03b2 = \u03b1 / (1 \u2212 \u03b1).\n5. Worked Example: If \u03b1 = 0.98, then \u03b2 = 0.98 / (1 \u2212 0.98) = 49. For IB = 20 \u03bcA, IC = 49 \u00d7 20 \u03bcA = 0.98 mA.\n6. Applications: Audio & signal amplifiers, Transistor switching drivers, Logic gates."
+      }
+    }
+  },
+  "EEE-U2-T3": {
+    "topic_id": "EEE-U2-T3",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 2,
+    "unit_title": "Analog Electronics & Integrated Circuits",
+    "topic": "JFET & MOSFET: Construction, Operation & Characteristics",
+    "subtopics": [
+      "JFET Construction & Drain/Transfer Characteristics",
+      "Enhancement & Depletion MOSFET",
+      "Comparison of BJT and JFET"
+    ],
+    "source_origin": "REF-BOOK + TEACHER-QP",
+    "teacher_source": "OLD CT QP For Ref.pdf (Pages 1\u20133) & Ref. Book Ch. 14.8\u201314.9",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "Unlike BJTs (current-controlled), FETs control drain current ID using an electric field applied at the Gate terminal (VGS), giving near-infinite input impedance.",
+      "why_we_study": "MOSFETs power modern microprocessors, power converters, and low-noise amplifiers.",
+      "basic_concepts": [
+        "JFET: Normally ON device; reverse-biasing Gate-Source widens depletion layer to pinch off channel.",
+        "Depletion MOSFET: Conducts at VGS = 0; can operate in both depletion and enhancement modes.",
+        "Enhancement MOSFET (EMOSFET): Normally OFF; requires VGS > Vth (threshold) to induce a conducting channel."
+      ],
+      "detailed_explanation": "Voltage-controlled unipolar field-effect transistors with very high input impedance.",
+      "important_definitions": [
+        "Pinch-off Voltage (VP): Drain-source voltage above which drain current saturates in a JFET.",
+        "Threshold Voltage (Vth): Minimum gate-source voltage needed to form a channel in an enhancement MOSFET."
+      ],
+      "important_formulas": [
+        "Shockley Eq (JFET): ID = IDSS (1 \u2212 VGS/VP)\u00b2"
+      ],
+      "step_by_step_derivation": [
+        "In a JFET, increasing reverse VGS narrows the channel cross-section until at VGS = VP the channel closes (ID = 0)."
+      ],
+      "solved_example": "For a JFET with IDSS = 10 mA and VP = \u22124 V at VGS = \u22122 V: ID = 10(1 \u2212 (\u22122)/(\u22124))\u00b2 = 10(0.25) = 2.5 mA.",
+      "diagram_ascii": "Gate (G) \u2500\u2500||\u2500\u2500 Channel (Drain D <\u2500\u2500> Source S)  [Insulated SiO2 in MOSFET]",
+      "real_world_applications": [
+        "CMOS digital ICs",
+        "High-speed power switching (SMPS)",
+        "High-impedance sensor buffers"
+      ],
+      "quick_revision_notes": [
+        "JFET: Normally ON device; reverse-biasing Gate-Source widens depletion layer to pinch off channel.",
+        "Depletion MOSFET: Conducts at VGS = 0; can operate in both depletion and enhancement modes.",
+        "Enhancement MOSFET (EMOSFET): Normally OFF; requires VGS > Vth (threshold) to induce a conducting channel."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "JFET & MOSFET: Construction, Operation & Characteristics: Pinch-off Voltage (VP): Drain-source voltage above which drain current saturates in a JFET.",
+        "four_mark": "1) Definition & Principle: Unlike BJTs (current-controlled), FETs control drain current ID using an electric field applied at the Gate terminal (VGS), giving near-infinite input impedance.\n2) Key Points: JFET: Normally ON device; reverse-biasing Gate-Source widens depletion layer to pinch off channel.; Depletion MOSFET: Conducts at VGS = 0; can operate in both depletion and enhancement modes.; Enhancement MOSFET (EMOSFET): Normally OFF; requires VGS > Vth (threshold) to induce a conducting channel.",
+        "twelve_mark": "1. Introduction & Principle: Unlike BJTs (current-controlled), FETs control drain current ID using an electric field applied at the Gate terminal (VGS), giving near-infinite input impedance.\n2. Construction / Core Concepts:\n- JFET: Normally ON device; reverse-biasing Gate-Source widens depletion layer to pinch off channel.\n- Depletion MOSFET: Conducts at VGS = 0; can operate in both depletion and enhancement modes.\n- Enhancement MOSFET (EMOSFET): Normally OFF; requires VGS > Vth (threshold) to induce a conducting channel.\n3. Key Formulas: Shockley Eq (JFET): ID = IDSS (1 \u2212 VGS/VP)\u00b2\n4. Derivation / Mechanism: In a JFET, increasing reverse VGS narrows the channel cross-section until at VGS = VP the channel closes (ID = 0).\n5. Worked Example: For a JFET with IDSS = 10 mA and VP = \u22124 V at VGS = \u22122 V: ID = 10(1 \u2212 (\u22122)/(\u22124))\u00b2 = 10(0.25) = 2.5 mA.\n6. Applications: CMOS digital ICs, High-speed power switching (SMPS), High-impedance sensor buffers."
+      }
+    }
+  },
+  "EEE-U2-T4": {
+    "topic_id": "EEE-U2-T4",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 2,
+    "unit_title": "Analog Electronics & Integrated Circuits",
+    "topic": "Linear Integrated Circuits: Ideal Op-Amp & LM741",
+    "subtopics": [
+      "Basic Concepts of Linear ICs",
+      "Ideal Op-Amp Characteristics",
+      "Equivalent Circuit of LM741 Op-Amp",
+      "Virtual Ground Concept"
+    ],
+    "source_origin": "AI-GENERATED (SYLLABUS-VERIFIED)",
+    "teacher_source": "SYLLABUS-26EEE1001T-EEE.pdf (Unit 2 SLO 5) \u2014 AI-Filled Missing Source",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "An Operational Amplifier (Op-Amp) is a high-gain differential DC-coupled voltage amplifier. The LM741 is the classic 8-pin general-purpose op-amp IC.",
+      "why_we_study": "Op-Amps are missing from the uploaded teacher QPs/Ref Book, yet SLO 5\u20139 of your official syllabus dedicates half of Unit 2 to Op-Amps.",
+      "basic_concepts": [
+        "Ideal Op-Amp properties: Infinite open-loop gain (AOL = \u221e), infinite input impedance (Zin = \u221e), zero output impedance (Zout = 0), infinite bandwidth, zero offset voltage.",
+        "Two golden rules (with negative feedback): (1) Zero current enters input terminals; (2) V+ = V\u2212 (virtual short/ground).",
+        "LM741 practical specs: AOL \u2248 2\u00d710\u2075, Zin \u2248 2 M\u03a9, Zout \u2248 75 \u03a9, supply \u00b115 V."
+      ],
+      "detailed_explanation": "AI-GENERATED (SYLLABUS-VERIFIED): Introduction to operational amplifiers, ideal assumptions, and the practical LM741 IC model.",
+      "important_definitions": [
+        "Operational Amplifier: A high-gain differential amplifier designed to perform mathematical operations (addition, subtraction, integration) using external feedback.",
+        "Virtual Ground: In an inverting op-amp with V+ grounded, negative feedback forces V\u2212 \u2248 0 V even though it is not physically connected to ground."
+      ],
+      "important_formulas": [
+        "Vout = AOL \u00b7 (V+ \u2212 V\u2212)",
+        "Ideal: Zin = \u221e, Zout = 0, AOL = \u221e, CMRR = \u221e"
+      ],
+      "step_by_step_derivation": [
+        "Since Vout = AOL(V+ \u2212 V\u2212) is finite while AOL \u2192 \u221e, the differential input (V+ \u2212 V\u2212) \u2192 0, yielding V+ \u2248 V\u2212."
+      ],
+      "solved_example": "If an LM741 has AOL = 10\u2075 and Vout = 5 V, the differential input is only 5 / 10\u2075 = 50 \u03bcV (virtually zero).",
+      "diagram_ascii": "V+ \u2500\u2500(+)\\ \n         \\___ Vout = AOL(V+ - V-)\nV- \u2500\u2500(-)/",
+      "real_world_applications": [
+        "Precision analog signal conditioning",
+        "Active filters",
+        "Sensor instrumentation amplifiers"
+      ],
+      "quick_revision_notes": [
+        "Ideal Op-Amp properties: Infinite open-loop gain (AOL = \u221e), infinite input impedance (Zin = \u221e), zero output impedance (Zout = 0), infinite bandwidth, zero offset voltage.",
+        "Two golden rules (with negative feedback): (1) Zero current enters input terminals; (2) V+ = V\u2212 (virtual short/ground).",
+        "LM741 practical specs: AOL \u2248 2\u00d710\u2075, Zin \u2248 2 M\u03a9, Zout \u2248 75 \u03a9, supply \u00b115 V."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "Linear Integrated Circuits: Ideal Op-Amp & LM741: Operational Amplifier: A high-gain differential amplifier designed to perform mathematical operations (addition, subtraction, integration) using external feedback.",
+        "four_mark": "1) Definition & Principle: An Operational Amplifier (Op-Amp) is a high-gain differential DC-coupled voltage amplifier. The LM741 is the classic 8-pin general-purpose op-amp IC.\n2) Key Points: Ideal Op-Amp properties: Infinite open-loop gain (AOL = \u221e), infinite input impedance (Zin = \u221e), zero output impedance (Zout = 0), infinite bandwidth, zero offset voltage.; Two golden rules (with negative feedback): (1) Zero current enters input terminals; (2) V+ = V\u2212 (virtual short/ground).; LM741 practical specs: AOL \u2248 2\u00d710\u2075, Zin \u2248 2 M\u03a9, Zout \u2248 75 \u03a9, supply \u00b115 V.",
+        "twelve_mark": "1. Introduction & Principle: An Operational Amplifier (Op-Amp) is a high-gain differential DC-coupled voltage amplifier. The LM741 is the classic 8-pin general-purpose op-amp IC.\n2. Construction / Core Concepts:\n- Ideal Op-Amp properties: Infinite open-loop gain (AOL = \u221e), infinite input impedance (Zin = \u221e), zero output impedance (Zout = 0), infinite bandwidth, zero offset voltage.\n- Two golden rules (with negative feedback): (1) Zero current enters input terminals; (2) V+ = V\u2212 (virtual short/ground).\n- LM741 practical specs: AOL \u2248 2\u00d710\u2075, Zin \u2248 2 M\u03a9, Zout \u2248 75 \u03a9, supply \u00b115 V.\n3. Key Formulas: Vout = AOL \u00b7 (V+ \u2212 V\u2212); Ideal: Zin = \u221e, Zout = 0, AOL = \u221e, CMRR = \u221e\n4. Derivation / Mechanism: Since Vout = AOL(V+ \u2212 V\u2212) is finite while AOL \u2192 \u221e, the differential input (V+ \u2212 V\u2212) \u2192 0, yielding V+ \u2248 V\u2212.\n5. Worked Example: If an LM741 has AOL = 10\u2075 and Vout = 5 V, the differential input is only 5 / 10\u2075 = 50 \u03bcV (virtually zero).\n6. Applications: Precision analog signal conditioning, Active filters, Sensor instrumentation amplifiers."
+      }
+    }
+  },
+  "EEE-U2-T5": {
+    "topic_id": "EEE-U2-T5",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 2,
+    "unit_title": "Analog Electronics & Integrated Circuits",
+    "topic": "Op-Amp Configurations & Applications (Inverting, Non-Inverting, Voltage Follower, Adder, Subtractor)",
+    "subtopics": [
+      "Open-Loop vs Closed-Loop Configurations",
+      "Inverting & Non-Inverting Amplifier",
+      "Voltage Follower (Unity-Gain Buffer)",
+      "Summing Amplifier (Adder) & Differential Amplifier (Subtractor)"
+    ],
+    "source_origin": "AI-GENERATED (SYLLABUS-VERIFIED)",
+    "teacher_source": "SYLLABUS-26EEE1001T-EEE.pdf (Unit 2 SLO 6\u20139) \u2014 AI-Filled Missing Source",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "Open-loop op-amps saturate to \u00b1Vsat (used as comparators). Adding negative feedback creates stable closed-loop amplifiers, buffers, adders, and subtractors.",
+      "why_we_study": "Required by Unit 2 SLO 6\u20139 (including practice: Inverting/Non-inverting amplifier using Op-Amp).",
+      "basic_concepts": [
+        "Inverting Amplifier: Input at (\u2212) via R1, feedback Rf, (+) grounded \u21d2 Vout = \u2212(Rf/R1)\u00b7Vin.",
+        "Non-Inverting Amplifier: Input at (+), feedback Rf & R1 at (\u2212) \u21d2 Vout = (1 + Rf/R1)\u00b7Vin.",
+        "Voltage Follower: Rf = 0, R1 = \u221e \u21d2 Vout = Vin (unity gain, high Zin, low Zout buffer).",
+        "Adder (Summing): Multiple inputs R1, R2, R3 to (\u2212) node \u21d2 Vout = \u2212Rf(V1/R1 + V2/R2 + ...).",
+        "Subtractor: Differential input across (+) and (\u2212) \u21d2 Vout = (Rf/R1)(V2 \u2212 V1) for matched resistors."
+      ],
+      "detailed_explanation": "AI-GENERATED (SYLLABUS-VERIFIED): Complete analysis and gain derivations for open-loop/closed-loop Op-Amp circuits and mathematical applications.",
+      "important_definitions": [
+        "Closed-Loop Gain: Voltage gain determined solely by external feedback resistors rather than the op-amp's internal open-loop gain."
+      ],
+      "important_formulas": [
+        "Inverting: Av = \u2212Rf / R1",
+        "Non-Inverting: Av = 1 + (Rf / R1)",
+        "Voltage Follower: Vout = Vin (Av = 1)",
+        "Adder (equal R): Vout = \u2212(Rf/R)(V1 + V2 + V3)",
+        "Subtractor: Vout = (Rf/R1)(V2 \u2212 V1)"
+      ],
+      "step_by_step_derivation": [
+        "Inverting Amplifier: V+ = 0 \u21d2 V\u2212 = 0 (virtual ground). Current through R1 is I1 = Vin/R1. Since zero current enters (\u2212), I1 flows through Rf: Vout = 0 \u2212 I1\u00b7Rf = \u2212(Rf/R1)\u00b7Vin."
+      ],
+      "solved_example": "Design an inverting amplifier with gain \u22125 using R1 = 10 k\u03a9: Choose Rf = 5 \u00d7 10 k\u03a9 = 50 k\u03a9. For Vin = 1.2 V, Vout = \u22126.0 V.",
+      "diagram_ascii": "Vin \u2500\u2500[R1]\u2500\u2500\u252c\u2500\u2500(-)\\\n            |      \\___ Vout = -(Rf/R1)Vin\n           [Rf]\u2500\u2500\u2500\u2500/\n       GND \u2500\u2500\u2500\u2500(+) ",
+      "real_world_applications": [
+        "Audio mixers (summing amplifier)",
+        "Impedance matching buffers (voltage follower)",
+        "Bridge sensor difference amplifiers (subtractor)"
+      ],
+      "quick_revision_notes": [
+        "Inverting Amplifier: Input at (\u2212) via R1, feedback Rf, (+) grounded \u21d2 Vout = \u2212(Rf/R1)\u00b7Vin.",
+        "Non-Inverting Amplifier: Input at (+), feedback Rf & R1 at (\u2212) \u21d2 Vout = (1 + Rf/R1)\u00b7Vin.",
+        "Voltage Follower: Rf = 0, R1 = \u221e \u21d2 Vout = Vin (unity gain, high Zin, low Zout buffer)."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "Op-Amp Configurations & Applications (Inverting, Non-Inverting, Voltage Follower, Adder, Subtractor): Closed-Loop Gain: Voltage gain determined solely by external feedback resistors rather than the op-amp's internal open-loop gain.",
+        "four_mark": "1) Definition & Principle: Open-loop op-amps saturate to \u00b1Vsat (used as comparators). Adding negative feedback creates stable closed-loop amplifiers, buffers, adders, and subtractors.\n2) Key Points: Inverting Amplifier: Input at (\u2212) via R1, feedback Rf, (+) grounded \u21d2 Vout = \u2212(Rf/R1)\u00b7Vin.; Non-Inverting Amplifier: Input at (+), feedback Rf & R1 at (\u2212) \u21d2 Vout = (1 + Rf/R1)\u00b7Vin.; Voltage Follower: Rf = 0, R1 = \u221e \u21d2 Vout = Vin (unity gain, high Zin, low Zout buffer).",
+        "twelve_mark": "1. Introduction & Principle: Open-loop op-amps saturate to \u00b1Vsat (used as comparators). Adding negative feedback creates stable closed-loop amplifiers, buffers, adders, and subtractors.\n2. Construction / Core Concepts:\n- Inverting Amplifier: Input at (\u2212) via R1, feedback Rf, (+) grounded \u21d2 Vout = \u2212(Rf/R1)\u00b7Vin.\n- Non-Inverting Amplifier: Input at (+), feedback Rf & R1 at (\u2212) \u21d2 Vout = (1 + Rf/R1)\u00b7Vin.\n- Voltage Follower: Rf = 0, R1 = \u221e \u21d2 Vout = Vin (unity gain, high Zin, low Zout buffer).\n- Adder (Summing): Multiple inputs R1, R2, R3 to (\u2212) node \u21d2 Vout = \u2212Rf(V1/R1 + V2/R2 + ...).\n- Subtractor: Differential input across (+) and (\u2212) \u21d2 Vout = (Rf/R1)(V2 \u2212 V1) for matched resistors.\n3. Key Formulas: Inverting: Av = \u2212Rf / R1; Non-Inverting: Av = 1 + (Rf / R1); Voltage Follower: Vout = Vin (Av = 1); Adder (equal R): Vout = \u2212(Rf/R)(V1 + V2 + V3); Subtractor: Vout = (Rf/R1)(V2 \u2212 V1)\n4. Derivation / Mechanism: Inverting Amplifier: V+ = 0 \u21d2 V\u2212 = 0 (virtual ground). Current through R1 is I1 = Vin/R1. Since zero current enters (\u2212), I1 flows through Rf: Vout = 0 \u2212 I1\u00b7Rf = \u2212(Rf/R1)\u00b7Vin.\n5. Worked Example: Design an inverting amplifier with gain \u22125 using R1 = 10 k\u03a9: Choose Rf = 5 \u00d7 10 k\u03a9 = 50 k\u03a9. For Vin = 1.2 V, Vout = \u22126.0 V.\n6. Applications: Audio mixers (summing amplifier), Impedance matching buffers (voltage follower), Bridge sensor difference amplifiers (subtractor)."
       }
     }
   },
@@ -2438,49 +2743,52 @@
     "subject_slug": "eee",
     "unit_number": 3,
     "unit_title": "Digital Electronics",
-    "topic": "Number Systems & Codes",
+    "topic": "Number System Conversions, 2's Complement & BCD Arithmetic",
     "subtopics": [
-      "Binary, Decimal, Octal, Hexadecimal conversions",
-      "2's complement subtraction",
-      "BCD number system & BCD addition"
+      "Binary, Decimal, Octal & Hexadecimal Conversions",
+      "1's & 2's Complement Subtraction",
+      "BCD Number System & BCD Addition (0110 Correction)"
     ],
-    "teacher_source": "EEE Unit 3 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/Unit 3 and 4 Question Bank (Page 1), Checklist & Ref. Book Ch. 16.2\u201316.4",
     "teacher_excerpts": [
-      "Start with number systems and Boolean algebra. Practise every conversion, truth table and circuit-based problem. [Heading 2] High-priority topics Number system conversions \u2014 Binary, Decimal, Octal and Hexadecimal [HIGH PRIORITY]",
-      "Number system conversions \u2014 Binary, Decimal, Octal and Hexadecimal [HIGH PRIORITY] 2\u2019s complement arithmetic [HIGH PRIORITY] Boolean algebra laws and simplification [HIGH PRIORITY]",
-      "BCD number system and BCD addition [IMPORTANT] BCD Adder \u2014 working principle and logic diagram [IMPORTANT] Implementation of Boolean expressions using Multiplexers [IMPORTANT]",
-      "\u2610 Practise all number-system conversions and 2\u2019s complement sums. \u2610 Memorise Boolean laws, common logic-gate symbols and truth tables. \u2610 Solve K-map questions for 2, 3 and 4 variables using both SOP and POS."
+      "Teacher Checklist & Question Bank (EEE/Unit 3 and 4 Question Bank (Page 1), Checklist & Ref. Book Ch. 16.2\u201316.4): Covers Binary, Decimal, Octal & Hexadecimal Conversions, 1's & 2's Complement Subtraction, BCD Number System & BCD Addition (0110 Correction)."
     ],
     "sections": {
-      "what_is_this": "Number Systems & Codes is a core topic in Unit 3 (Digital Electronics) of EEE. High-priority foundational conversions and arithmetic from Unit 3 & 4 Checklist and Question Bank.",
-      "why_we_study": "Mastering Number Systems & Codes builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Digital Electronics.",
+      "what_is_this": "Digital computers represent numbers in binary (base 2), octal (base 8), and hexadecimal (base 16). BCD encodes each decimal digit (0\u20139) into 4 binary bits.",
+      "why_we_study": "High-priority foundational topic in Unit 3 Checklist; directly tested in 2-mark and 4-mark exam questions.",
       "basic_concepts": [
-        "Binary, Decimal, Octal, Hexadecimal conversions: Key building block under Number Systems & Codes.",
-        "2's complement subtraction: Key building block under Number Systems & Codes.",
-        "BCD number system & BCD addition: Key building block under Number Systems & Codes."
+        "2's Complement = 1's Complement + 1 (invert all bits and add 1).",
+        "Subtraction A \u2212 B using 2's complement: Add A + (2's complement of B). If carry out = 1, discard carry (positive result); if carry = 0, take 2's complement of sum with negative sign.",
+        "BCD Addition: If 4-bit sum > 9 (1001) or produces a carry, add 0110 (6) to correct it."
       ],
-      "detailed_explanation": "High-priority foundational conversions and arithmetic from Unit 3 & 4 Checklist and Question Bank. In your teacher's syllabus, Number Systems & Codes is structured around 3 essential subtopics: Binary, Decimal, Octal, Hexadecimal conversions, 2's complement subtraction, BCD number system & BCD addition. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Converting numbers across bases, performing signed binary subtraction via 2's complement, and adding BCD digits with 0110 correction when sum > 9.",
       "important_definitions": [
-        "Binary, Decimal, Octal, Hexadecimal conversions: Core concept defined in Digital Electronics (EEE).",
-        "2's complement subtraction: Core concept defined in Digital Electronics (EEE).",
-        "BCD number system & BCD addition: Core concept defined in Digital Electronics (EEE)."
+        "BCD (Binary Coded Decimal): A 4-bit binary code representing each decimal digit from 0000 (0) to 1001 (9)."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply Number Systems & Codes step by step using the subtopics (Binary, Decimal, Octal, Hexadecimal conversions, 2's complement subtraction) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[Number Systems & Codes]\n  \u251c\u2500\u2500 Binary, Decimal, Octal, Hexadecimal conversions\n  \u251c\u2500\u2500 2's complement subtraction\n  \u251c\u2500\u2500 BCD number system & BCD addition",
+      "important_formulas": [
+        "(2's comp) = (1's comp) + 1",
+        "BCD Correction: Add 0110 if Sum > 9 or Carry = 1"
+      ],
+      "step_by_step_derivation": [
+        "16 = 10 + 6; adding 0110 (6) skips the 6 invalid 4-bit states (1010\u20131111) to wrap into the next decimal digit."
+      ],
+      "solved_example": "Convert (101101.101)2 to decimal: 32 + 0 + 8 + 4 + 0 + 1 + 0.5 + 0 + 0.125 = 45.625.",
+      "diagram_ascii": "Decimal <\u2500\u2500(\u00f72 / \u00d72)\u2500\u2500> Binary <\u2500\u2500(group 3 bits)\u2500\u2500> Octal\n                          \u2514\u2500\u2500\u2500\u2500\u2500\u2500(group 4 bits)\u2500\u2500> Hexadecimal",
       "real_world_applications": [
-        "Practical engineering & academic use of Number Systems & Codes in Digital Electronics."
+        "Digital calculators & 7-segment displays (BCD)",
+        "CPU ALU signed arithmetic (2's complement)",
+        "Memory addressing (Hex)"
       ],
       "quick_revision_notes": [
-        "Remember the 3 pillars: Binary, Decimal, Octal, Hexadecimal conversions, 2's complement subtraction, BCD number system & BCD addition.",
-        "Core takeaway: High-priority foundational conversions and arithmetic from Unit 3 & 4 Checklist and Question Bank.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "2's Complement = 1's Complement + 1 (invert all bits and add 1).",
+        "Subtraction A \u2212 B using 2's complement: Add A + (2's complement of B). If carry out = 1, discard carry (positive result); if carry = 0, take 2's complement of sum with negative sign.",
+        "BCD Addition: If 4-bit sum > 9 (1001) or produces a carry, add 0110 (6) to correct it."
       ],
       "exam_ready_answers": {
-        "two_mark": "Number Systems & Codes: High-priority foundational conversions and arithmetic from Unit 3 & 4 Checklist and Question Bank. Key elements: Binary, Decimal, Octal, Hexadecimal conversions, 2's complement subtraction, BCD number system & BCD addition.",
-        "four_mark": "1) Definition & Purpose: Number Systems & Codes is a core topic in Unit 3 (Digital Electronics) of EEE. High-priority foundational conversions and arithmetic from Unit 3 & 4 Checklist and Question Bank.\n2) Core Components: Binary, Decimal, Octal, Hexadecimal conversions; 2's complement subtraction; BCD number system & BCD addition.\n3) Key Insight: High-priority foundational conversions and arithmetic from Unit 3 & 4 Checklist and Question Bank.",
-        "twelve_mark": "1. Introduction: Number Systems & Codes is a core topic in Unit 3 (Digital Electronics) of EEE. High-priority foundational conversions and arithmetic from Unit 3 & 4 Checklist and Question Bank.\n2. Core Concepts & Structure: Detailed breakdown of Binary, Decimal, Octal, Hexadecimal conversions, 2's complement subtraction, BCD number system & BCD addition.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of Number Systems & Codes in Digital Electronics.."
+        "two_mark": "Number System Conversions, 2's Complement & BCD Arithmetic: BCD (Binary Coded Decimal): A 4-bit binary code representing each decimal digit from 0000 (0) to 1001 (9).",
+        "four_mark": "1) Definition & Principle: Digital computers represent numbers in binary (base 2), octal (base 8), and hexadecimal (base 16). BCD encodes each decimal digit (0\u20139) into 4 binary bits.\n2) Key Points: 2's Complement = 1's Complement + 1 (invert all bits and add 1).; Subtraction A \u2212 B using 2's complement: Add A + (2's complement of B). If carry out = 1, discard carry (positive result); if carry = 0, take 2's complement of sum with negative sign.; BCD Addition: If 4-bit sum > 9 (1001) or produces a carry, add 0110 (6) to correct it.",
+        "twelve_mark": "1. Introduction & Principle: Digital computers represent numbers in binary (base 2), octal (base 8), and hexadecimal (base 16). BCD encodes each decimal digit (0\u20139) into 4 binary bits.\n2. Construction / Core Concepts:\n- 2's Complement = 1's Complement + 1 (invert all bits and add 1).\n- Subtraction A \u2212 B using 2's complement: Add A + (2's complement of B). If carry out = 1, discard carry (positive result); if carry = 0, take 2's complement of sum with negative sign.\n- BCD Addition: If 4-bit sum > 9 (1001) or produces a carry, add 0110 (6) to correct it.\n3. Key Formulas: (2's comp) = (1's comp) + 1; BCD Correction: Add 0110 if Sum > 9 or Carry = 1\n4. Derivation / Mechanism: 16 = 10 + 6; adding 0110 (6) skips the 6 invalid 4-bit states (1010\u20131111) to wrap into the next decimal digit.\n5. Worked Example: Convert (101101.101)2 to decimal: 32 + 0 + 8 + 4 + 0 + 1 + 0.5 + 0 + 0.125 = 45.625.\n6. Applications: Digital calculators & 7-segment displays (BCD), CPU ALU signed arithmetic (2's complement), Memory addressing (Hex)."
       }
     }
   },
@@ -2490,52 +2798,57 @@
     "subject_slug": "eee",
     "unit_number": 3,
     "unit_title": "Digital Electronics",
-    "topic": "Boolean Algebra & K-Map Minimization",
+    "topic": "Boolean Algebra, Logic Gates, SOP/POS & K-Map Minimization",
     "subtopics": [
-      "Boolean laws & De Morgan's theorems",
-      "Logic gates (XOR, XNOR, basic gates)",
-      "Canonical & Standard SOP/POS forms (minterms/maxterms)",
-      "2, 3, and 4-variable K-map minimization"
+      "Boolean Laws & De Morgan's Theorems",
+      "Basic, Universal & XOR/XNOR Gates",
+      "Canonical & Standard SOP/POS (Minterms/Maxterms)",
+      "2, 3 & 4-Variable K-Map Minimization"
     ],
-    "teacher_source": "EEE Unit 3 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/Unit 3 and 4 Question Bank (Pages 1, 2, 7), Checklist & Ref. Book Ch. 16.5",
     "teacher_excerpts": [
-      "Start with number systems and Boolean algebra. Practise every conversion, truth table and circuit-based problem. [Heading 2] High-priority topics Number system conversions \u2014 Binary, Decimal, Octal and Hexadecimal [HIGH PRIORITY]",
-      "Boolean algebra laws and simplification [HIGH PRIORITY] Logic gates and implementation of Boolean expressions using gates [HIGH PRIORITY] SOP and POS forms \u2014 minterms and maxterms [HIGH PRIORITY]",
-      "Logic gates and implementation of Boolean expressions using gates [HIGH PRIORITY] SOP and POS forms \u2014 minterms and maxterms [HIGH PRIORITY] K-map minimization \u2014 2, 3 and 4 variables (SOP and POS) [HIGH PRIORITY]",
-      "K-map minimization \u2014 2, 3 and 4 variables (SOP and POS) [HIGH PRIORITY] Half Adder and Full Adder \u2014 truth tables, logic diagrams and working [HIGH PRIORITY] Multiplexer (4:1) and Demultiplexer (1:4) \u2014 working and truth tables [HIGH PRIORITY]"
+      "Teacher Checklist & Question Bank (EEE/Unit 3 and 4 Question Bank (Pages 1, 2, 7), Checklist & Ref. Book Ch. 16.5): Covers Boolean Laws & De Morgan's Theorems, Basic, Universal & XOR/XNOR Gates, Canonical & Standard SOP/POS (Minterms/Maxterms)."
     ],
     "sections": {
-      "what_is_this": "Boolean Algebra & K-Map Minimization is a core topic in Unit 3 (Digital Electronics) of EEE. High-priority minimization and logic gate realization.",
-      "why_we_study": "Mastering Boolean Algebra & K-Map Minimization builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Digital Electronics.",
+      "what_is_this": "Boolean algebra manipulates binary variables (0, 1) using AND, OR, NOT operations. Karnaugh Maps group adjacent 1s (SOP) or 0s (POS) in powers of 2 to minimize gate count.",
+      "why_we_study": "4-variable K-Map minimization is the single most repeated 12-mark question in Unit 3 (appears 7 times in Old QP compilation Page 7).",
       "basic_concepts": [
-        "Boolean laws & De Morgan's theorems: Key building block under Boolean Algebra & K-Map Minimization.",
-        "Logic gates (XOR, XNOR, basic gates): Key building block under Boolean Algebra & K-Map Minimization.",
-        "Canonical & Standard SOP/POS forms (minterms/maxterms): Key building block under Boolean Algebra & K-Map Minimization.",
-        "2, 3, and 4-variable K-map minimization: Key building block under Boolean Algebra & K-Map Minimization."
+        "De Morgan's Theorems: (A\u00b7B)' = A' + B' and (A + B)' = A' \u00b7 B'.",
+        "SOP (Sum of Products): Uses minterms (m_i where output = 1).",
+        "POS (Product of Sums): Uses maxterms (M_i where output = 0).",
+        "K-Map grouping: Group 16, 8, 4, 2, or 1 cells in Gray-code order (00, 01, 11, 10)."
       ],
-      "detailed_explanation": "High-priority minimization and logic gate realization. In your teacher's syllabus, Boolean Algebra & K-Map Minimization is structured around 4 essential subtopics: Boolean laws & De Morgan's theorems, Logic gates (XOR, XNOR, basic gates), Canonical & Standard SOP/POS forms (minterms/maxterms), 2, 3, and 4-variable K-map minimization. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Simplifying switching functions algebraically and graphically using Karnaugh Maps, then realizing them with logic gates.",
       "important_definitions": [
-        "Boolean laws & De Morgan's theorems: Core concept defined in Digital Electronics (EEE).",
-        "Logic gates (XOR, XNOR, basic gates): Core concept defined in Digital Electronics (EEE).",
-        "Canonical & Standard SOP/POS forms (minterms/maxterms): Core concept defined in Digital Electronics (EEE).",
-        "2, 3, and 4-variable K-map minimization: Core concept defined in Digital Electronics (EEE)."
+        "Minterm: A product term containing all variables in true or complemented form.",
+        "Maxterm: A sum term containing all variables in true or complemented form."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply Boolean Algebra & K-Map Minimization step by step using the subtopics (Boolean laws & De Morgan's theorems, Logic gates (XOR, XNOR, basic gates)) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[Boolean Algebra & K-Map Minimization]\n  \u251c\u2500\u2500 Boolean laws & De Morgan's theorems\n  \u251c\u2500\u2500 Logic gates (XOR, XNOR, basic gates)\n  \u251c\u2500\u2500 Canonical & Standard SOP/POS forms (minterms/maxterms)\n  \u251c\u2500\u2500 2, 3, and 4-variable K-map minimization",
+      "important_formulas": [
+        "(A\u00b7B)' = A' + B'",
+        "(A + B)' = A'\u00b7B'",
+        "XOR: Y = A'B + AB'",
+        "XNOR: Y = AB + A'B'"
+      ],
+      "step_by_step_derivation": [
+        "A + AB + ABC + ABCD = A(1 + B + BC + BCD) = A(1) = A (Absorption Law)."
+      ],
+      "solved_example": "Minimize F(A,B,C) = \u03a3m(1,3,5,7): In a 3-variable K-map, all 4 cells with C=1 form a quad \u21d2 F = C.",
+      "diagram_ascii": "AB\\CD | 00  01  11  10\n------+----------------\n  00  | m0  m1  m3  m2\n  01  | m4  m5  m7  m6\n  11  | m12 m13 m15 m14\n  10  | m8  m9  m11 m10",
       "real_world_applications": [
-        "Practical engineering & academic use of Boolean Algebra & K-Map Minimization in Digital Electronics."
+        "Digital IC optimization",
+        "Reducing chip area & power",
+        "Hardware control logic"
       ],
       "quick_revision_notes": [
-        "Remember the 4 pillars: Boolean laws & De Morgan's theorems, Logic gates (XOR, XNOR, basic gates), Canonical & Standard SOP/POS forms (minterms/maxterms), 2, 3, and 4-variable K-map minimization.",
-        "Core takeaway: High-priority minimization and logic gate realization.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "De Morgan's Theorems: (A\u00b7B)' = A' + B' and (A + B)' = A' \u00b7 B'.",
+        "SOP (Sum of Products): Uses minterms (m_i where output = 1).",
+        "POS (Product of Sums): Uses maxterms (M_i where output = 0)."
       ],
       "exam_ready_answers": {
-        "two_mark": "Boolean Algebra & K-Map Minimization: High-priority minimization and logic gate realization. Key elements: Boolean laws & De Morgan's theorems, Logic gates (XOR, XNOR, basic gates), Canonical & Standard SOP/POS forms (minterms/maxterms).",
-        "four_mark": "1) Definition & Purpose: Boolean Algebra & K-Map Minimization is a core topic in Unit 3 (Digital Electronics) of EEE. High-priority minimization and logic gate realization.\n2) Core Components: Boolean laws & De Morgan's theorems; Logic gates (XOR, XNOR, basic gates); Canonical & Standard SOP/POS forms (minterms/maxterms); 2, 3, and 4-variable K-map minimization.\n3) Key Insight: High-priority minimization and logic gate realization.",
-        "twelve_mark": "1. Introduction: Boolean Algebra & K-Map Minimization is a core topic in Unit 3 (Digital Electronics) of EEE. High-priority minimization and logic gate realization.\n2. Core Concepts & Structure: Detailed breakdown of Boolean laws & De Morgan's theorems, Logic gates (XOR, XNOR, basic gates), Canonical & Standard SOP/POS forms (minterms/maxterms), 2, 3, and 4-variable K-map minimization.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of Boolean Algebra & K-Map Minimization in Digital Electronics.."
+        "two_mark": "Boolean Algebra, Logic Gates, SOP/POS & K-Map Minimization: Minterm: A product term containing all variables in true or complemented form.",
+        "four_mark": "1) Definition & Principle: Boolean algebra manipulates binary variables (0, 1) using AND, OR, NOT operations. Karnaugh Maps group adjacent 1s (SOP) or 0s (POS) in powers of 2 to minimize gate count.\n2) Key Points: De Morgan's Theorems: (A\u00b7B)' = A' + B' and (A + B)' = A' \u00b7 B'.; SOP (Sum of Products): Uses minterms (m_i where output = 1).; POS (Product of Sums): Uses maxterms (M_i where output = 0).",
+        "twelve_mark": "1. Introduction & Principle: Boolean algebra manipulates binary variables (0, 1) using AND, OR, NOT operations. Karnaugh Maps group adjacent 1s (SOP) or 0s (POS) in powers of 2 to minimize gate count.\n2. Construction / Core Concepts:\n- De Morgan's Theorems: (A\u00b7B)' = A' + B' and (A + B)' = A' \u00b7 B'.\n- SOP (Sum of Products): Uses minterms (m_i where output = 1).\n- POS (Product of Sums): Uses maxterms (M_i where output = 0).\n- K-Map grouping: Group 16, 8, 4, 2, or 1 cells in Gray-code order (00, 01, 11, 10).\n3. Key Formulas: (A\u00b7B)' = A' + B'; (A + B)' = A'\u00b7B'; XOR: Y = A'B + AB'; XNOR: Y = AB + A'B'\n4. Derivation / Mechanism: A + AB + ABC + ABCD = A(1 + B + BC + BCD) = A(1) = A (Absorption Law).\n5. Worked Example: Minimize F(A,B,C) = \u03a3m(1,3,5,7): In a 3-variable K-map, all 4 cells with C=1 form a quad \u21d2 F = C.\n6. Applications: Digital IC optimization, Reducing chip area & power, Hardware control logic."
       }
     }
   },
@@ -2545,52 +2858,55 @@
     "subject_slug": "eee",
     "unit_number": 3,
     "unit_title": "Digital Electronics",
-    "topic": "Combinational Logic Circuits",
+    "topic": "Combinational Circuits: Adders, Multiplexers & Demultiplexers",
     "subtopics": [
       "Half Adder & Full Adder",
-      "BCD Adder (0110 correction)",
+      "BCD Adder",
       "4\u00d71 Multiplexer & 1\u00d74 Demultiplexer",
-      "Implementing Boolean functions using MUX"
+      "Implementing Boolean Expressions using MUX"
     ],
-    "teacher_source": "EEE Unit 3 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/Unit 3 and 4 Question Bank (Pages 1\u20132) & Checklist",
     "teacher_excerpts": [
-      "Logic gates and implementation of Boolean expressions using gates [HIGH PRIORITY] SOP and POS forms \u2014 minterms and maxterms [HIGH PRIORITY] K-map minimization \u2014 2, 3 and 4 variables (SOP and POS) [HIGH PRIORITY]",
-      "Half Adder and Full Adder \u2014 truth tables, logic diagrams and working [HIGH PRIORITY] Multiplexer (4:1) and Demultiplexer (1:4) \u2014 working and truth tables [HIGH PRIORITY] [Heading 2] Also prepare",
-      "Multiplexer (4:1) and Demultiplexer (1:4) \u2014 working and truth tables [HIGH PRIORITY] [Heading 2] Also prepare BCD number system and BCD addition [IMPORTANT]",
-      "BCD Adder \u2014 working principle and logic diagram [IMPORTANT] Implementation of Boolean expressions using Multiplexers [IMPORTANT] [Heading 1] UNIT 4 \u2014 ELECTRICAL MACHINES AND MEASURING INSTRUMENTS"
+      "Teacher Checklist & Question Bank (EEE/Unit 3 and 4 Question Bank (Pages 1\u20132) & Checklist): Covers Half Adder & Full Adder, BCD Adder, 4\u00d71 Multiplexer & 1\u00d74 Demultiplexer."
     ],
     "sections": {
-      "what_is_this": "Combinational Logic Circuits is a core topic in Unit 3 (Digital Electronics) of EEE. Core combinational building blocks.",
-      "why_we_study": "Mastering Combinational Logic Circuits builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Digital Electronics.",
+      "what_is_this": "Combinational circuits produce outputs depending solely on present inputs. Adders perform binary/BCD addition; MUX selects 1 of N inputs; DEMUX routes 1 input to N outputs.",
+      "why_we_study": "Every subtopic here is explicitly listed as High Priority / Part C 12-mark in your Unit 3 Question Bank.",
       "basic_concepts": [
-        "Half Adder & Full Adder: Key building block under Combinational Logic Circuits.",
-        "BCD Adder (0110 correction): Key building block under Combinational Logic Circuits.",
-        "4\u00d71 Multiplexer & 1\u00d74 Demultiplexer: Key building block under Combinational Logic Circuits.",
-        "Implementing Boolean functions using MUX: Key building block under Combinational Logic Circuits."
+        "Half Adder: Adds 2 bits (A, B) \u2192 Sum = A \u2295 B, Carry = A\u00b7B.",
+        "Full Adder: Adds 3 bits (A, B, Cin) \u2192 Sum = A \u2295 B \u2295 Cin, Cout = AB + Cin(A \u2295 B).",
+        "4\u00d71 MUX: 4 data inputs (I0\u2013I3), 2 select lines (S1, S0), 1 output Y = S1'S0'I0 + S1'S0I1 + S1S0'I2 + S1S0I3.",
+        "1\u00d74 DEMUX: 1 data input D, 2 select lines, 4 outputs (Y0\u2013Y3)."
       ],
-      "detailed_explanation": "Core combinational building blocks. In your teacher's syllabus, Combinational Logic Circuits is structured around 4 essential subtopics: Half Adder & Full Adder, BCD Adder (0110 correction), 4\u00d71 Multiplexer & 1\u00d74 Demultiplexer, Implementing Boolean functions using MUX. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Design, truth tables, Boolean expressions, and logic diagrams of arithmetic and data-routing combinational circuits.",
       "important_definitions": [
-        "Half Adder & Full Adder: Core concept defined in Digital Electronics (EEE).",
-        "BCD Adder (0110 correction): Core concept defined in Digital Electronics (EEE).",
-        "4\u00d71 Multiplexer & 1\u00d74 Demultiplexer: Core concept defined in Digital Electronics (EEE).",
-        "Implementing Boolean functions using MUX: Core concept defined in Digital Electronics (EEE)."
+        "Multiplexer (MUX): A combinational data selector that routes one of 2^n inputs to a single output line using n select lines.",
+        "Demultiplexer (DEMUX): A data distributor that routes a single input to one of 2^n output lines."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply Combinational Logic Circuits step by step using the subtopics (Half Adder & Full Adder, BCD Adder (0110 correction)) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[Combinational Logic Circuits]\n  \u251c\u2500\u2500 Half Adder & Full Adder\n  \u251c\u2500\u2500 BCD Adder (0110 correction)\n  \u251c\u2500\u2500 4\u00d71 Multiplexer & 1\u00d74 Demultiplexer\n  \u251c\u2500\u2500 Implementing Boolean functions using MUX",
+      "important_formulas": [
+        "HA: S = A\u2295B, C = AB",
+        "FA: S = A\u2295B\u2295Cin, Cout = AB + BCin + ACin"
+      ],
+      "step_by_step_derivation": [
+        "Full Adder = Two Half Adders + one OR gate: S = (A\u2295B)\u2295Cin; Cout = AB + Cin(A\u2295B)."
+      ],
+      "solved_example": "Implement F(A,B,C) = \u03a3m(1,2,6,7) using 4\u00d71 MUX with A,B as select lines: I0=C (m0=0,m1=1), I1=C' (m2=1,m3=0), I2=0 (m4=0,m5=0), I3=1 (m6=1,m7=1).",
+      "diagram_ascii": "I0..I3 \u2500\u2500\u25b6 [ 4\u00d71 MUX ] \u2500\u2500\u25b6 Y\n              \u25b2 \u25b2\n            S1   S0",
       "real_world_applications": [
-        "Practical engineering & academic use of Combinational Logic Circuits in Digital Electronics."
+        "CPU Arithmetic Logic Units (ALUs)",
+        "Time-division multiplexing in telecom",
+        "Function generators"
       ],
       "quick_revision_notes": [
-        "Remember the 4 pillars: Half Adder & Full Adder, BCD Adder (0110 correction), 4\u00d71 Multiplexer & 1\u00d74 Demultiplexer, Implementing Boolean functions using MUX.",
-        "Core takeaway: Core combinational building blocks.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Half Adder: Adds 2 bits (A, B) \u2192 Sum = A \u2295 B, Carry = A\u00b7B.",
+        "Full Adder: Adds 3 bits (A, B, Cin) \u2192 Sum = A \u2295 B \u2295 Cin, Cout = AB + Cin(A \u2295 B).",
+        "4\u00d71 MUX: 4 data inputs (I0\u2013I3), 2 select lines (S1, S0), 1 output Y = S1'S0'I0 + S1'S0I1 + S1S0'I2 + S1S0I3."
       ],
       "exam_ready_answers": {
-        "two_mark": "Combinational Logic Circuits: Core combinational building blocks. Key elements: Half Adder & Full Adder, BCD Adder (0110 correction), 4\u00d71 Multiplexer & 1\u00d74 Demultiplexer.",
-        "four_mark": "1) Definition & Purpose: Combinational Logic Circuits is a core topic in Unit 3 (Digital Electronics) of EEE. Core combinational building blocks.\n2) Core Components: Half Adder & Full Adder; BCD Adder (0110 correction); 4\u00d71 Multiplexer & 1\u00d74 Demultiplexer; Implementing Boolean functions using MUX.\n3) Key Insight: Core combinational building blocks.",
-        "twelve_mark": "1. Introduction: Combinational Logic Circuits is a core topic in Unit 3 (Digital Electronics) of EEE. Core combinational building blocks.\n2. Core Concepts & Structure: Detailed breakdown of Half Adder & Full Adder, BCD Adder (0110 correction), 4\u00d71 Multiplexer & 1\u00d74 Demultiplexer, Implementing Boolean functions using MUX.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of Combinational Logic Circuits in Digital Electronics.."
+        "two_mark": "Combinational Circuits: Adders, Multiplexers & Demultiplexers: Multiplexer (MUX): A combinational data selector that routes one of 2^n inputs to a single output line using n select lines.",
+        "four_mark": "1) Definition & Principle: Combinational circuits produce outputs depending solely on present inputs. Adders perform binary/BCD addition; MUX selects 1 of N inputs; DEMUX routes 1 input to N outputs.\n2) Key Points: Half Adder: Adds 2 bits (A, B) \u2192 Sum = A \u2295 B, Carry = A\u00b7B.; Full Adder: Adds 3 bits (A, B, Cin) \u2192 Sum = A \u2295 B \u2295 Cin, Cout = AB + Cin(A \u2295 B).; 4\u00d71 MUX: 4 data inputs (I0\u2013I3), 2 select lines (S1, S0), 1 output Y = S1'S0'I0 + S1'S0I1 + S1S0'I2 + S1S0I3.",
+        "twelve_mark": "1. Introduction & Principle: Combinational circuits produce outputs depending solely on present inputs. Adders perform binary/BCD addition; MUX selects 1 of N inputs; DEMUX routes 1 input to N outputs.\n2. Construction / Core Concepts:\n- Half Adder: Adds 2 bits (A, B) \u2192 Sum = A \u2295 B, Carry = A\u00b7B.\n- Full Adder: Adds 3 bits (A, B, Cin) \u2192 Sum = A \u2295 B \u2295 Cin, Cout = AB + Cin(A \u2295 B).\n- 4\u00d71 MUX: 4 data inputs (I0\u2013I3), 2 select lines (S1, S0), 1 output Y = S1'S0'I0 + S1'S0I1 + S1S0'I2 + S1S0I3.\n- 1\u00d74 DEMUX: 1 data input D, 2 select lines, 4 outputs (Y0\u2013Y3).\n3. Key Formulas: HA: S = A\u2295B, C = AB; FA: S = A\u2295B\u2295Cin, Cout = AB + BCin + ACin\n4. Derivation / Mechanism: Full Adder = Two Half Adders + one OR gate: S = (A\u2295B)\u2295Cin; Cout = AB + Cin(A\u2295B).\n5. Worked Example: Implement F(A,B,C) = \u03a3m(1,2,6,7) using 4\u00d71 MUX with A,B as select lines: I0=C (m0=0,m1=1), I1=C' (m2=1,m3=0), I2=0 (m4=0,m5=0), I3=1 (m6=1,m7=1).\n6. Applications: CPU Arithmetic Logic Units (ALUs), Time-division multiplexing in telecom, Function generators."
       }
     }
   },
@@ -2600,49 +2916,53 @@
     "subject_slug": "eee",
     "unit_number": 4,
     "unit_title": "Electrical Machines and Measuring Instruments",
-    "topic": "DC Machines & Single-Phase Transformer",
+    "topic": "DC Generator, DC Motor & Single-Phase Transformer",
     "subtopics": [
-      "DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes)",
-      "DC Motor (traction, speed control)",
-      "Single-Phase Transformer (static device, core/windings, losses, step-up/step-down)"
+      "DC Generator Construction, Fleming's Right-Hand Rule & Applications",
+      "DC Motor Working, Fleming's Left-Hand Rule & Applications",
+      "Single-Phase Transformer Construction, Losses & Step-Up/Step-Down Action"
     ],
-    "teacher_source": "EEE Unit 4 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/Unit 3 and 4 Question Bank (Pages 3\u20135, 7), Checklist & Ref. Book Ch. 6\u20137",
     "teacher_excerpts": [
-      "[Heading 1] UNIT 4 \u2014 ELECTRICAL MACHINES AND MEASURING INSTRUMENTS For each machine, prepare a labelled construction diagram, working principle and applications. For instruments, focus on construction and operating principle. [Heading 2] High-priority topics",
-      "DC Generator \u2014 construction, working principle and applications [HIGH PRIORITY] DC Motor \u2014 construction, working principle and applications [HIGH PRIORITY] Single-phase Transformer \u2014 construction, working principle and applications [HIGH PRIORITY]",
-      "Single-phase Transformer \u2014 construction, working principle and applications [HIGH PRIORITY] Single-phase Induction Motor \u2014 working principle and starting methods [HIGH PRIORITY] Synchronous Motor \u2014 construction, working principle and applications [HIGH PRIORITY]",
-      "Single-phase Induction Motor \u2014 working principle and starting methods [HIGH PRIORITY] Synchronous Motor \u2014 construction, working principle and applications [HIGH PRIORITY] Moving Coil and Moving Iron Instruments \u2014 construction and working principle [HIGH PRIORITY]"
+      "Teacher Checklist & Question Bank (EEE/Unit 3 and 4 Question Bank (Pages 3\u20135, 7), Checklist & Ref. Book Ch. 6\u20137): Covers DC Generator Construction, Fleming's Right-Hand Rule & Applications, DC Motor Working, Fleming's Left-Hand Rule & Applications, Single-Phase Transformer Construction, Losses & Step-Up/Step-Down Action."
     ],
     "sections": {
-      "what_is_this": "DC Machines & Single-Phase Transformer is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Prepare labelled construction diagram \u2192 working principle \u2192 applications.",
-      "why_we_study": "Mastering DC Machines & Single-Phase Transformer builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Electrical Machines and Measuring Instruments.",
+      "what_is_this": "DC Generators convert mechanical energy to DC electrical energy (Faraday's law + commutator); DC Motors convert DC electrical energy to mechanical rotation; Transformers transfer AC power magnetically between coils.",
+      "why_we_study": "All three are marked HIGH PRIORITY in your Checklist and appear as 13-mark/12-mark questions in Unit 4 QB and Old QPs.",
       "basic_concepts": [
-        "DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes): Key building block under DC Machines & Single-Phase Transformer.",
-        "DC Motor (traction, speed control): Key building block under DC Machines & Single-Phase Transformer.",
-        "Single-Phase Transformer (static device, core/windings, losses, step-up/step-down): Key building block under DC Machines & Single-Phase Transformer."
+        "Commutator: Mechanical rectifier that converts AC induced in armature to DC (generator) or reverses current to maintain unidirectional torque (motor).",
+        "Laminated Silicon Steel Core: Reduces eddy current loss (lamination) and hysteresis loss (silicon steel).",
+        "Transformer: Static device working on mutual induction; cannot work on DC (no changing flux d\u03a6/dt = 0)."
       ],
-      "detailed_explanation": "Prepare labelled construction diagram \u2192 working principle \u2192 applications. In your teacher's syllabus, DC Machines & Single-Phase Transformer is structured around 3 essential subtopics: DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes), DC Motor (traction, speed control), Single-Phase Transformer (static device, core/windings, losses, step-up/step-down). Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Construction (laminated silicon steel core, commutator, carbon brushes, pole shoes), working principles, and applications of DC machines and transformers.",
       "important_definitions": [
-        "DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes): Core concept defined in Electrical Machines and Measuring Instruments (EEE).",
-        "DC Motor (traction, speed control): Core concept defined in Electrical Machines and Measuring Instruments (EEE).",
-        "Single-Phase Transformer (static device, core/windings, losses, step-up/step-down): Core concept defined in Electrical Machines and Measuring Instruments (EEE)."
+        "Fleming's Right-Hand Rule: Thumb = motion, Forefinger = field, Middle finger = induced EMF (Generators).",
+        "Transformer Turns Ratio: V1 / V2 = N1 / N2 = I2 / I1."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply DC Machines & Single-Phase Transformer step by step using the subtopics (DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes), DC Motor (traction, speed control)) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[DC Machines & Single-Phase Transformer]\n  \u251c\u2500\u2500 DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes)\n  \u251c\u2500\u2500 DC Motor (traction, speed control)\n  \u251c\u2500\u2500 Single-Phase Transformer (static device, core/windings, losses, step-up/step-down)",
+      "important_formulas": [
+        "Transformer: V1/V2 = N1/N2",
+        "EMF Eq: E = 4.44 f \u03a6m N",
+        "DC Motor Torque: T \u221d \u03a6 Ia"
+      ],
+      "step_by_step_derivation": [
+        "Transformer EMF: Flux \u03a6 = \u03a6m sin \u03c9t \u21d2 e = \u2212N d\u03a6/dt = \u2212N \u03c9 \u03a6m cos \u03c9t \u21d2 Erms = (2\u03c0f N \u03a6m)/\u221a2 = 4.44 f \u03a6m N."
+      ],
+      "solved_example": "A 230 V / 115 V single-phase transformer has N1 = 500 turns. Secondary turns N2 = 500 \u00d7 (115/230) = 250 turns (step-down).",
+      "diagram_ascii": "V1 AC \u2500\u2500\u25b6 [N1] ===(Magnetic Core \u03a6)=== [N2] \u2500\u2500\u25b6 V2 AC",
       "real_world_applications": [
-        "Practical engineering & academic use of DC Machines & Single-Phase Transformer in Electrical Machines and Measuring Instruments."
+        "DC Motors: Electric traction, cranes, adjustable-speed fans",
+        "Transformers: Power transmission step-up & distribution step-down"
       ],
       "quick_revision_notes": [
-        "Remember the 3 pillars: DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes), DC Motor (traction, speed control), Single-Phase Transformer (static device, core/windings, losses, step-up/step-down).",
-        "Core takeaway: Prepare labelled construction diagram \u2192 working principle \u2192 applications.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Commutator: Mechanical rectifier that converts AC induced in armature to DC (generator) or reverses current to maintain unidirectional torque (motor).",
+        "Laminated Silicon Steel Core: Reduces eddy current loss (lamination) and hysteresis loss (silicon steel).",
+        "Transformer: Static device working on mutual induction; cannot work on DC (no changing flux d\u03a6/dt = 0)."
       ],
       "exam_ready_answers": {
-        "two_mark": "DC Machines & Single-Phase Transformer: Prepare labelled construction diagram \u2192 working principle \u2192 applications. Key elements: DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes), DC Motor (traction, speed control), Single-Phase Transformer (static device, core/windings, losses, step-up/step-down).",
-        "four_mark": "1) Definition & Purpose: DC Machines & Single-Phase Transformer is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Prepare labelled construction diagram \u2192 working principle \u2192 applications.\n2) Core Components: DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes); DC Motor (traction, speed control); Single-Phase Transformer (static device, core/windings, losses, step-up/step-down).\n3) Key Insight: Prepare labelled construction diagram \u2192 working principle \u2192 applications.",
-        "twelve_mark": "1. Introduction: DC Machines & Single-Phase Transformer is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Prepare labelled construction diagram \u2192 working principle \u2192 applications.\n2. Core Concepts & Structure: Detailed breakdown of DC Generator (Fleming's right-hand rule, commutator, laminated silicon steel, brushes, pole shoes), DC Motor (traction, speed control), Single-Phase Transformer (static device, core/windings, losses, step-up/step-down).\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of DC Machines & Single-Phase Transformer in Electrical Machines and Measuring Instruments.."
+        "two_mark": "DC Generator, DC Motor & Single-Phase Transformer: Fleming's Right-Hand Rule: Thumb = motion, Forefinger = field, Middle finger = induced EMF (Generators).",
+        "four_mark": "1) Definition & Principle: DC Generators convert mechanical energy to DC electrical energy (Faraday's law + commutator); DC Motors convert DC electrical energy to mechanical rotation; Transformers transfer AC power magnetically between coils.\n2) Key Points: Commutator: Mechanical rectifier that converts AC induced in armature to DC (generator) or reverses current to maintain unidirectional torque (motor).; Laminated Silicon Steel Core: Reduces eddy current loss (lamination) and hysteresis loss (silicon steel).; Transformer: Static device working on mutual induction; cannot work on DC (no changing flux d\u03a6/dt = 0).",
+        "twelve_mark": "1. Introduction & Principle: DC Generators convert mechanical energy to DC electrical energy (Faraday's law + commutator); DC Motors convert DC electrical energy to mechanical rotation; Transformers transfer AC power magnetically between coils.\n2. Construction / Core Concepts:\n- Commutator: Mechanical rectifier that converts AC induced in armature to DC (generator) or reverses current to maintain unidirectional torque (motor).\n- Laminated Silicon Steel Core: Reduces eddy current loss (lamination) and hysteresis loss (silicon steel).\n- Transformer: Static device working on mutual induction; cannot work on DC (no changing flux d\u03a6/dt = 0).\n3. Key Formulas: Transformer: V1/V2 = N1/N2; EMF Eq: E = 4.44 f \u03a6m N; DC Motor Torque: T \u221d \u03a6 Ia\n4. Derivation / Mechanism: Transformer EMF: Flux \u03a6 = \u03a6m sin \u03c9t \u21d2 e = \u2212N d\u03a6/dt = \u2212N \u03c9 \u03a6m cos \u03c9t \u21d2 Erms = (2\u03c0f N \u03a6m)/\u221a2 = 4.44 f \u03a6m N.\n5. Worked Example: A 230 V / 115 V single-phase transformer has N1 = 500 turns. Secondary turns N2 = 500 \u00d7 (115/230) = 250 turns (step-down).\n6. Applications: DC Motors: Electric traction, cranes, adjustable-speed fans, Transformers: Power transmission step-up & distribution step-down."
       }
     }
   },
@@ -2652,49 +2972,54 @@
     "subject_slug": "eee",
     "unit_number": 4,
     "unit_title": "Electrical Machines and Measuring Instruments",
-    "topic": "AC & Special Motors",
+    "topic": "AC & Special Motors (Single-Phase Induction, Synchronous, BLDC & PMSM)",
     "subtopics": [
-      "Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start)",
-      "Synchronous Motor (constant speed, magnetic locking, slip rings)",
-      "BLDC Motor (electronic commutation, Hall sensors) & PMSM"
+      "Double Revolving Field Theory & Split-Phase Starting",
+      "Capacitor-Start Induction-Run Motor",
+      "Synchronous Motor (Magnetic Locking & Constant Speed)",
+      "BLDC Motor (Hall Sensors & Electronic Commutation) & PMSM"
     ],
-    "teacher_source": "EEE Unit 4 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/Unit 3 and 4 Question Bank (Pages 3\u20135, 7), Checklist & Ref. Book Ch. 9\u201310",
     "teacher_excerpts": [
-      "DC Motor \u2014 construction, working principle and applications [HIGH PRIORITY] Single-phase Transformer \u2014 construction, working principle and applications [HIGH PRIORITY] Single-phase Induction Motor \u2014 working principle and starting methods [HIGH PRIORITY]",
-      "Single-phase Transformer \u2014 construction, working principle and applications [HIGH PRIORITY] Single-phase Induction Motor \u2014 working principle and starting methods [HIGH PRIORITY] Synchronous Motor \u2014 construction, working principle and applications [HIGH PRIORITY]",
-      "Single-phase Induction Motor \u2014 working principle and starting methods [HIGH PRIORITY] Synchronous Motor \u2014 construction, working principle and applications [HIGH PRIORITY] Moving Coil and Moving Iron Instruments \u2014 construction and working principle [HIGH PRIORITY]",
-      "Synchronous Motor \u2014 construction, working principle and applications [HIGH PRIORITY] Moving Coil and Moving Iron Instruments \u2014 construction and working principle [HIGH PRIORITY] Induction Type Energy Meter \u2014 working principle [HIGH PRIORITY]"
+      "Teacher Checklist & Question Bank (EEE/Unit 3 and 4 Question Bank (Pages 3\u20135, 7), Checklist & Ref. Book Ch. 9\u201310): Covers Double Revolving Field Theory & Split-Phase Starting, Capacitor-Start Induction-Run Motor, Synchronous Motor (Magnetic Locking & Constant Speed)."
     ],
     "sections": {
-      "what_is_this": "AC & Special Motors is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Motor construction, starting methods, and applications.",
-      "why_we_study": "Mastering AC & Special Motors builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Electrical Machines and Measuring Instruments.",
+      "what_is_this": "Single-phase AC produces two equal, opposite rotating fields (net starting torque = 0), requiring an auxiliary winding or capacitor to start. BLDC and PMSM use permanent-magnet rotors with electronic inverter control.",
+      "why_we_study": "Single-phase IM, Synchronous Motor, and BLDC appear in Unit 4 QB (Q4\u2013Q8) and Old QP Page 7.",
       "basic_concepts": [
-        "Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start): Key building block under AC & Special Motors.",
-        "Synchronous Motor (constant speed, magnetic locking, slip rings): Key building block under AC & Special Motors.",
-        "BLDC Motor (electronic commutation, Hall sensors) & PMSM: Key building block under AC & Special Motors."
+        "Single-phase IM: Main + Auxiliary winding displaced by 90\u00b0; centrifugal switch disconnects auxiliary winding at ~75% speed.",
+        "Capacitor-start motor gives higher starting torque than resistance-start due to larger phase angle (~90\u00b0).",
+        "Synchronous Motor: Runs at constant synchronous speed Ns = 120f/P regardless of load.",
+        "BLDC Motor: Trapezoidal back-EMF, electronic commutation via inverter + Hall-effect position sensors."
       ],
-      "detailed_explanation": "Motor construction, starting methods, and applications. In your teacher's syllabus, AC & Special Motors is structured around 3 essential subtopics: Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start), Synchronous Motor (constant speed, magnetic locking, slip rings), BLDC Motor (electronic commutation, Hall sensors) & PMSM. Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Why single-phase induction motors are not self-starting, starting methods, constant-speed synchronous motors, and modern electronically commutated BLDC/PMSM drives.",
       "important_definitions": [
-        "Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start): Core concept defined in Electrical Machines and Measuring Instruments (EEE).",
-        "Synchronous Motor (constant speed, magnetic locking, slip rings): Core concept defined in Electrical Machines and Measuring Instruments (EEE).",
-        "BLDC Motor (electronic commutation, Hall sensors) & PMSM: Core concept defined in Electrical Machines and Measuring Instruments (EEE)."
+        "Synchronous Speed (Ns): Ns = 120f / P (in RPM).",
+        "Electronic Commutation: Switching stator phases via semiconductor inverter instead of mechanical brushes."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply AC & Special Motors step by step using the subtopics (Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start), Synchronous Motor (constant speed, magnetic locking, slip rings)) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[AC & Special Motors]\n  \u251c\u2500\u2500 Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start)\n  \u251c\u2500\u2500 Synchronous Motor (constant speed, magnetic locking, slip rings)\n  \u251c\u2500\u2500 BLDC Motor (electronic commutation, Hall sensors) & PMSM",
+      "important_formulas": [
+        "Ns = 120 f / P"
+      ],
+      "step_by_step_derivation": [
+        "Double Revolving Field Theory: Pulsating flux \u03a6m cos \u03c9t = (\u03a6m/2)\u2220\u03c9t + (\u03a6m/2)\u2220\u2212\u03c9t. At standstill, forward and backward torques are equal and opposite, so net starting torque is zero."
+      ],
+      "solved_example": "For a 4-pole synchronous motor on 50 Hz supply: Ns = (120 \u00d7 50) / 4 = 1500 RPM.",
+      "diagram_ascii": "DC Supply \u2500\u2500\u25b6 [3-Ph Inverter] \u2500\u2500\u25b6 [BLDC Stator] <\u2500\u2500(Hall Sensors)\u2500\u2500 [PM Rotor]",
       "real_world_applications": [
-        "Practical engineering & academic use of AC & Special Motors in Electrical Machines and Measuring Instruments."
+        "Ceiling fans & pumps (1-ph IM)",
+        "Drones, EVs, robotics (BLDC & PMSM)",
+        "Power factor correction (Synchronous motor)"
       ],
       "quick_revision_notes": [
-        "Remember the 3 pillars: Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start), Synchronous Motor (constant speed, magnetic locking, slip rings), BLDC Motor (electronic commutation, Hall sensors) & PMSM.",
-        "Core takeaway: Motor construction, starting methods, and applications.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Single-phase IM: Main + Auxiliary winding displaced by 90\u00b0; centrifugal switch disconnects auxiliary winding at ~75% speed.",
+        "Capacitor-start motor gives higher starting torque than resistance-start due to larger phase angle (~90\u00b0).",
+        "Synchronous Motor: Runs at constant synchronous speed Ns = 120f/P regardless of load."
       ],
       "exam_ready_answers": {
-        "two_mark": "AC & Special Motors: Motor construction, starting methods, and applications. Key elements: Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start), Synchronous Motor (constant speed, magnetic locking, slip rings), BLDC Motor (electronic commutation, Hall sensors) & PMSM.",
-        "four_mark": "1) Definition & Purpose: AC & Special Motors is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Motor construction, starting methods, and applications.\n2) Core Components: Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start); Synchronous Motor (constant speed, magnetic locking, slip rings); BLDC Motor (electronic commutation, Hall sensors) & PMSM.\n3) Key Insight: Motor construction, starting methods, and applications.",
-        "twelve_mark": "1. Introduction: AC & Special Motors is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Motor construction, starting methods, and applications.\n2. Core Concepts & Structure: Detailed breakdown of Single-phase Induction Motor (double revolving field theory, resistance-start, capacitor-start), Synchronous Motor (constant speed, magnetic locking, slip rings), BLDC Motor (electronic commutation, Hall sensors) & PMSM.\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of AC & Special Motors in Electrical Machines and Measuring Instruments.."
+        "two_mark": "AC & Special Motors (Single-Phase Induction, Synchronous, BLDC & PMSM): Synchronous Speed (Ns): Ns = 120f / P (in RPM).",
+        "four_mark": "1) Definition & Principle: Single-phase AC produces two equal, opposite rotating fields (net starting torque = 0), requiring an auxiliary winding or capacitor to start. BLDC and PMSM use permanent-magnet rotors with electronic inverter control.\n2) Key Points: Single-phase IM: Main + Auxiliary winding displaced by 90\u00b0; centrifugal switch disconnects auxiliary winding at ~75% speed.; Capacitor-start motor gives higher starting torque than resistance-start due to larger phase angle (~90\u00b0).; Synchronous Motor: Runs at constant synchronous speed Ns = 120f/P regardless of load.",
+        "twelve_mark": "1. Introduction & Principle: Single-phase AC produces two equal, opposite rotating fields (net starting torque = 0), requiring an auxiliary winding or capacitor to start. BLDC and PMSM use permanent-magnet rotors with electronic inverter control.\n2. Construction / Core Concepts:\n- Single-phase IM: Main + Auxiliary winding displaced by 90\u00b0; centrifugal switch disconnects auxiliary winding at ~75% speed.\n- Capacitor-start motor gives higher starting torque than resistance-start due to larger phase angle (~90\u00b0).\n- Synchronous Motor: Runs at constant synchronous speed Ns = 120f/P regardless of load.\n- BLDC Motor: Trapezoidal back-EMF, electronic commutation via inverter + Hall-effect position sensors.\n3. Key Formulas: Ns = 120 f / P\n4. Derivation / Mechanism: Double Revolving Field Theory: Pulsating flux \u03a6m cos \u03c9t = (\u03a6m/2)\u2220\u03c9t + (\u03a6m/2)\u2220\u2212\u03c9t. At standstill, forward and backward torques are equal and opposite, so net starting torque is zero.\n5. Worked Example: For a 4-pole synchronous motor on 50 Hz supply: Ns = (120 \u00d7 50) / 4 = 1500 RPM.\n6. Applications: Ceiling fans & pumps (1-ph IM), Drones, EVs, robotics (BLDC & PMSM), Power factor correction (Synchronous motor)."
       }
     }
   },
@@ -2704,52 +3029,226 @@
     "subject_slug": "eee",
     "unit_number": 4,
     "unit_title": "Electrical Machines and Measuring Instruments",
-    "topic": "Measuring Instruments",
+    "topic": "Measuring Instruments (PMMC, MI, Dynamometer, Energy Meter, Megger, DMM & DSO)",
     "subtopics": [
-      "Indicating, recording, integrating instruments (deflecting, controlling, damping torques)",
-      "PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments",
+      "Indicating, Recording & Integrating Instruments (Torques)",
+      "PMMC, Moving Iron (Attraction/Repulsion) & Dynamometer",
       "Induction Type Energy Meter",
-      "Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO)"
+      "Megger, Digital Multimeter (DMM) & Digital Storage Oscilloscope (DSO)"
     ],
-    "teacher_source": "EEE Unit 4 Study Resource",
+    "source_origin": "TEACHER-PROVIDED",
+    "teacher_source": "EEE/Unit 3 and 4 Question Bank (Pages 3\u20137), Checklist & Ref. Book Ch. 11",
     "teacher_excerpts": [
-      "[Heading 1] UNIT 4 \u2014 ELECTRICAL MACHINES AND MEASURING INSTRUMENTS For each machine, prepare a labelled construction diagram, working principle and applications. For instruments, focus on construction and operating principle. [Heading 2] High-priority topics",
-      "For each machine, prepare a labelled construction diagram, working principle and applications. For instruments, focus on construction and operating principle. [Heading 2] High-priority topics DC Generator \u2014 construction, working principle and applications [HIGH PRIORITY]",
-      "Moving Coil and Moving Iron Instruments \u2014 construction and working principle [HIGH PRIORITY] Induction Type Energy Meter \u2014 working principle [HIGH PRIORITY] Megger \u2014 construction, working principle and applications [HIGH PRIORITY]",
-      "Classification of measuring instruments \u2014 indicating, recording and integrating [IMPORTANT] Digital Multimeter \u2014 purpose, functions and basic operation [IMPORTANT] DSO (Digital Storage Oscilloscope) \u2014 purpose, main blocks and applications [IMPORTANT]"
+      "Teacher Checklist & Question Bank (EEE/Unit 3 and 4 Question Bank (Pages 3\u20137), Checklist & Ref. Book Ch. 11): Covers Indicating, Recording & Integrating Instruments (Torques), PMMC, Moving Iron (Attraction/Repulsion) & Dynamometer, Induction Type Energy Meter."
     ],
     "sections": {
-      "what_is_this": "Measuring Instruments is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Construction, operating principle, torque equations, and block diagrams.",
-      "why_we_study": "Mastering Measuring Instruments builds the conceptual foundation required for both university examinations (2M, 4M, and 12M questions) and practical applications in Electrical Machines and Measuring Instruments.",
+      "what_is_this": "Indicating instruments (PMMC, MI, Dynamometer) show instantaneous values via deflecting, controlling, and damping torques. Integrating instruments (Energy meter) sum power over time. Digital instruments (DMM, DSO) digitize signals via ADC.",
+      "why_we_study": "PMMC, MI, DMM, and DSO are heavily repeated across Unit 4 QB (Q9\u2013Q15) and Old QP Pages 6\u20137.",
       "basic_concepts": [
-        "Indicating, recording, integrating instruments (deflecting, controlling, damping torques): Key building block under Measuring Instruments.",
-        "PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments: Key building block under Measuring Instruments.",
-        "Induction Type Energy Meter: Key building block under Measuring Instruments.",
-        "Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO): Key building block under Measuring Instruments."
+        "Three torques in indicating instruments: Deflecting (Td), Controlling (Tc), Damping (eddy-current / air-friction / fluid-friction).",
+        "PMMC: DC only, uniform scale (Td = NBIA \u221d I).",
+        "Moving Iron (MI): Works on both AC & DC, non-uniform scale (Td \u221d I\u00b2).",
+        "Energy Meter: Shunt & series magnets produce eddy currents in aluminum disc; brake magnet provides braking torque.",
+        "Megger: Hand-driven DC generator (500\u20132500 V) for insulation resistance."
       ],
-      "detailed_explanation": "Construction, operating principle, torque equations, and block diagrams. In your teacher's syllabus, Measuring Instruments is structured around 4 essential subtopics: Indicating, recording, integrating instruments (deflecting, controlling, damping torques), PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments, Induction Type Energy Meter, Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO). Start by understanding each subtopic's core definition, then connect how they work together in exam problems.",
+      "detailed_explanation": "Construction, working principle, deflecting/controlling/damping torques, and block diagrams of analog and digital measuring instruments.",
       "important_definitions": [
-        "Indicating, recording, integrating instruments (deflecting, controlling, damping torques): Core concept defined in Electrical Machines and Measuring Instruments (EEE).",
-        "PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments: Core concept defined in Electrical Machines and Measuring Instruments (EEE).",
-        "Induction Type Energy Meter: Core concept defined in Electrical Machines and Measuring Instruments (EEE).",
-        "Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO): Core concept defined in Electrical Machines and Measuring Instruments (EEE)."
+        "PMMC: Permanent Magnet Moving Coil instrument operating on Lorentz force on a current-carrying coil in a permanent magnet field.",
+        "DSO: Digital Storage Oscilloscope that samples, digitizes (ADC), stores in memory, and displays waveforms."
       ],
-      "important_formulas": [],
-      "step_by_step_derivation": [],
-      "solved_example": "Apply Measuring Instruments step by step using the subtopics (Indicating, recording, integrating instruments (deflecting, controlling, damping torques), PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments) directly to a standard Part B (4-mark) or Part C (12-mark) prompt.",
-      "diagram_ascii": "[Measuring Instruments]\n  \u251c\u2500\u2500 Indicating, recording, integrating instruments (deflecting, controlling, damping torques)\n  \u251c\u2500\u2500 PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments\n  \u251c\u2500\u2500 Induction Type Energy Meter\n  \u251c\u2500\u2500 Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO)",
+      "important_formulas": [
+        "PMMC: Td = N\u00b7B\u00b7l\u00b7b\u00b7I = G\u00b7I",
+        "MI: Td = (1/2) I\u00b2 (dL/d\u03b8)",
+        "Energy: E = \u222b v(t)\u00b7i(t) dt"
+      ],
+      "step_by_step_derivation": [
+        "At steady pointer deflection, Td = Tc. For spring control Tc = K\u03b8 \u21d2 \u03b8 \u221d I (PMMC linear scale) vs \u03b8 \u221d I\u00b2 (MI square-law scale)."
+      ],
+      "solved_example": "DMM Block Diagram: Input \u2192 Signal Conditioning / Attenuator \u2192 ADC \u2192 Digital Logic / Auto-Ranging \u2192 LCD Display.",
+      "diagram_ascii": "Analog Input \u2500\u2500\u25b6 [Attenuator] \u2500\u2500\u25b6 [ADC] \u2500\u2500\u25b6 [Memory / DSP] \u2500\u2500\u25b6 [Display]",
       "real_world_applications": [
-        "Practical engineering & academic use of Measuring Instruments in Electrical Machines and Measuring Instruments."
+        "Domestic kWh billing (Energy meter)",
+        "Cable insulation testing (Megger)",
+        "Circuit debugging (DMM & DSO)"
       ],
       "quick_revision_notes": [
-        "Remember the 4 pillars: Indicating, recording, integrating instruments (deflecting, controlling, damping torques), PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments, Induction Type Energy Meter, Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO).",
-        "Core takeaway: Construction, operating principle, torque equations, and block diagrams.",
-        "Always include labelled diagrams/examples in 4M and 12M answers."
+        "Three torques in indicating instruments: Deflecting (Td), Controlling (Tc), Damping (eddy-current / air-friction / fluid-friction).",
+        "PMMC: DC only, uniform scale (Td = NBIA \u221d I).",
+        "Moving Iron (MI): Works on both AC & DC, non-uniform scale (Td \u221d I\u00b2)."
       ],
       "exam_ready_answers": {
-        "two_mark": "Measuring Instruments: Construction, operating principle, torque equations, and block diagrams. Key elements: Indicating, recording, integrating instruments (deflecting, controlling, damping torques), PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments, Induction Type Energy Meter.",
-        "four_mark": "1) Definition & Purpose: Measuring Instruments is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Construction, operating principle, torque equations, and block diagrams.\n2) Core Components: Indicating, recording, integrating instruments (deflecting, controlling, damping torques); PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments; Induction Type Energy Meter; Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO).\n3) Key Insight: Construction, operating principle, torque equations, and block diagrams.",
-        "twelve_mark": "1. Introduction: Measuring Instruments is a core topic in Unit 4 (Electrical Machines and Measuring Instruments) of EEE. Construction, operating principle, torque equations, and block diagrams.\n2. Core Concepts & Structure: Detailed breakdown of Indicating, recording, integrating instruments (deflecting, controlling, damping torques), PMMC, Moving Iron (attraction/repulsion), Dynamometer instruments, Induction Type Energy Meter, Megger, Digital Multimeter (DMM), Digital Storage Oscilloscope (DSO).\n3. Framework & Analysis: Step-by-step explanation with examples.\n4. Working / Illustration: Clear labelled diagram and example.\n5. Applications & Conclusion: Practical engineering & academic use of Measuring Instruments in Electrical Machines and Measuring Instruments.."
+        "two_mark": "Measuring Instruments (PMMC, MI, Dynamometer, Energy Meter, Megger, DMM & DSO): PMMC: Permanent Magnet Moving Coil instrument operating on Lorentz force on a current-carrying coil in a permanent magnet field.",
+        "four_mark": "1) Definition & Principle: Indicating instruments (PMMC, MI, Dynamometer) show instantaneous values via deflecting, controlling, and damping torques. Integrating instruments (Energy meter) sum power over time. Digital instruments (DMM, DSO) digitize signals via ADC.\n2) Key Points: Three torques in indicating instruments: Deflecting (Td), Controlling (Tc), Damping (eddy-current / air-friction / fluid-friction).; PMMC: DC only, uniform scale (Td = NBIA \u221d I).; Moving Iron (MI): Works on both AC & DC, non-uniform scale (Td \u221d I\u00b2).",
+        "twelve_mark": "1. Introduction & Principle: Indicating instruments (PMMC, MI, Dynamometer) show instantaneous values via deflecting, controlling, and damping torques. Integrating instruments (Energy meter) sum power over time. Digital instruments (DMM, DSO) digitize signals via ADC.\n2. Construction / Core Concepts:\n- Three torques in indicating instruments: Deflecting (Td), Controlling (Tc), Damping (eddy-current / air-friction / fluid-friction).\n- PMMC: DC only, uniform scale (Td = NBIA \u221d I).\n- Moving Iron (MI): Works on both AC & DC, non-uniform scale (Td \u221d I\u00b2).\n- Energy Meter: Shunt & series magnets produce eddy currents in aluminum disc; brake magnet provides braking torque.\n- Megger: Hand-driven DC generator (500\u20132500 V) for insulation resistance.\n3. Key Formulas: PMMC: Td = N\u00b7B\u00b7l\u00b7b\u00b7I = G\u00b7I; MI: Td = (1/2) I\u00b2 (dL/d\u03b8); Energy: E = \u222b v(t)\u00b7i(t) dt\n4. Derivation / Mechanism: At steady pointer deflection, Td = Tc. For spring control Tc = K\u03b8 \u21d2 \u03b8 \u221d I (PMMC linear scale) vs \u03b8 \u221d I\u00b2 (MI square-law scale).\n5. Worked Example: DMM Block Diagram: Input \u2192 Signal Conditioning / Attenuator \u2192 ADC \u2192 Digital Logic / Auto-Ranging \u2192 LCD Display.\n6. Applications: Domestic kWh billing (Energy meter), Cable insulation testing (Megger), Circuit debugging (DMM & DSO)."
+      }
+    }
+  },
+  "EEE-U5-T1": {
+    "topic_id": "EEE-U5-T1",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 5,
+    "unit_title": "Electric Power Generation and Electric Safety",
+    "topic": "Electric Power Generation (Non-Renewable & Renewable) and Power System Layout",
+    "subtopics": [
+      "Non-Renewable: Thermal & Nuclear Energy",
+      "Renewable: Solar & Wind Energy",
+      "Generation, Transmission & Distribution Layout",
+      "11 kV / 400 V Substation Layout"
+    ],
+    "source_origin": "AI-GENERATED + REF-BOOK (SYLLABUS-VERIFIED)",
+    "teacher_source": "SYLLABUS-26EEE1001T-EEE.pdf (Unit 5 SLO 1\u20133) & S.K. Bhattacharya Ref. Book Ch. 13.1\u201313.8",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "Electric power is generated at power stations (thermal, nuclear, solar, wind), stepped up to high voltage (132/220/400 kV) for low-loss transmission, and stepped down at 11 kV / 400 V substations for consumers.",
+      "why_we_study": "Unit 5 had zero questions in the uploaded Question Bank; this covers SLO 1\u20133 of your official syllabus.",
+      "basic_concepts": [
+        "Thermal Plant: Coal/gas heats boiler \u2192 steam drives turbine \u2192 alternator generates electricity.",
+        "Nuclear Plant: Controlled fission of U-235 in reactor \u2192 heat exchanger \u2192 steam turbine \u2192 alternator.",
+        "Solar PV: Semiconductor solar cells convert sunlight directly into DC electricity (inverter converts to AC).",
+        "Wind Energy: Wind turns rotor blades \u2192 gearbox \u2192 generator.",
+        "11 kV / 400 V Substation: 11 kV incoming feeder \u2192 Isolator \u2192 Circuit Breaker \u2192 Step-down Transformer (11 kV/400 V, \u0394-Y) \u2192 400 V 3-phase / 230 V 1-phase distribution."
+      ],
+      "detailed_explanation": "AI-GENERATED + REF-BOOK (SYLLABUS-VERIFIED): How electricity is generated from thermal, nuclear, solar, and wind plants and delivered via transmission lines and 11 kV / 400 V distribution substations.",
+      "important_definitions": [
+        "Substation: An electrical facility that transforms voltage levels, switches circuits, and protects the power grid."
+      ],
+      "important_formulas": [
+        "Transmission Loss: P_loss = I\u00b2R = (P / V cos \u03c6)\u00b2 R",
+        "3-Phase Line-to-Neutral: Vph = 400 / \u221a3 \u2248 230 V"
+      ],
+      "step_by_step_derivation": [
+        "Since P = \u221a3 VL IL cos \u03c6, increasing transmission voltage VL reduces line current IL, which reduces I\u00b2R copper losses quadratically."
+      ],
+      "solved_example": "Doubling transmission voltage from 11 kV to 22 kV halves the current and cuts I\u00b2R line losses to 1/4th.",
+      "diagram_ascii": "[Generating Stn 11kV] \u2500\u25b6 [Step-Up 132kV] \u2500\u25b6 [Transmission] \u2500\u25b6 [11kV/400V Substation] \u2500\u25b6 [Home 230V]",
+      "real_world_applications": [
+        "National electricity grid",
+        "Utility distribution feeders",
+        "Industrial & campus substations"
+      ],
+      "quick_revision_notes": [
+        "Thermal Plant: Coal/gas heats boiler \u2192 steam drives turbine \u2192 alternator generates electricity.",
+        "Nuclear Plant: Controlled fission of U-235 in reactor \u2192 heat exchanger \u2192 steam turbine \u2192 alternator.",
+        "Solar PV: Semiconductor solar cells convert sunlight directly into DC electricity (inverter converts to AC)."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "Electric Power Generation (Non-Renewable & Renewable) and Power System Layout: Substation: An electrical facility that transforms voltage levels, switches circuits, and protects the power grid.",
+        "four_mark": "1) Definition & Principle: Electric power is generated at power stations (thermal, nuclear, solar, wind), stepped up to high voltage (132/220/400 kV) for low-loss transmission, and stepped down at 11 kV / 400 V substations for consumers.\n2) Key Points: Thermal Plant: Coal/gas heats boiler \u2192 steam drives turbine \u2192 alternator generates electricity.; Nuclear Plant: Controlled fission of U-235 in reactor \u2192 heat exchanger \u2192 steam turbine \u2192 alternator.; Solar PV: Semiconductor solar cells convert sunlight directly into DC electricity (inverter converts to AC).",
+        "twelve_mark": "1. Introduction & Principle: Electric power is generated at power stations (thermal, nuclear, solar, wind), stepped up to high voltage (132/220/400 kV) for low-loss transmission, and stepped down at 11 kV / 400 V substations for consumers.\n2. Construction / Core Concepts:\n- Thermal Plant: Coal/gas heats boiler \u2192 steam drives turbine \u2192 alternator generates electricity.\n- Nuclear Plant: Controlled fission of U-235 in reactor \u2192 heat exchanger \u2192 steam turbine \u2192 alternator.\n- Solar PV: Semiconductor solar cells convert sunlight directly into DC electricity (inverter converts to AC).\n- Wind Energy: Wind turns rotor blades \u2192 gearbox \u2192 generator.\n- 11 kV / 400 V Substation: 11 kV incoming feeder \u2192 Isolator \u2192 Circuit Breaker \u2192 Step-down Transformer (11 kV/400 V, \u0394-Y) \u2192 400 V 3-phase / 230 V 1-phase distribution.\n3. Key Formulas: Transmission Loss: P_loss = I\u00b2R = (P / V cos \u03c6)\u00b2 R; 3-Phase Line-to-Neutral: Vph = 400 / \u221a3 \u2248 230 V\n4. Derivation / Mechanism: Since P = \u221a3 VL IL cos \u03c6, increasing transmission voltage VL reduces line current IL, which reduces I\u00b2R copper losses quadratically.\n5. Worked Example: Doubling transmission voltage from 11 kV to 22 kV halves the current and cuts I\u00b2R line losses to 1/4th.\n6. Applications: National electricity grid, Utility distribution feeders, Industrial & campus substations."
+      }
+    }
+  },
+  "EEE-U5-T2": {
+    "topic_id": "EEE-U5-T2",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 5,
+    "unit_title": "Electric Power Generation and Electric Safety",
+    "topic": "Electricity Tariff, Energy Audit, Rooftop Solar Sizing & Net Metering",
+    "subtopics": [
+      "Electricity Tariff & Energy Audit",
+      "Importance of Energy Saving",
+      "Rooftop Solar Panel Calculation for Home",
+      "Government Subsidy & Net Metering"
+    ],
+    "source_origin": "AI-GENERATED (SYLLABUS-VERIFIED)",
+    "teacher_source": "SYLLABUS-26EEE1001T-EEE.pdf (Unit 5 SLO 4\u20135) \u2014 AI-Filled Missing Source",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "Electricity tariff is the rate schedule for billing energy (kWh). Rooftop solar sizing matches daily kWh consumption to panel kW capacity, while net metering credits excess solar energy exported to the grid.",
+      "why_we_study": "Explicitly required by Unit 5 SLO 4\u20135 of your official syllabus and absent from teacher QPs.",
+      "basic_concepts": [
+        "1 Unit of Electricity = 1 kWh = 1000 Watts \u00d7 1 hour.",
+        "Two-part tariff: Total Bill = Fixed Charge (kW) + Energy Charge (kWh).",
+        "Energy Audit: Systematic inspection of energy flows to identify waste and improve efficiency (LEDs, BLDC fans, 5-star appliances).",
+        "Rooftop Solar Sizing: Required kW \u2248 Daily kWh / (Peak Sun Hours \u00d7 System Efficiency ~0.8).",
+        "Net Metering: Bi-directional meter records (Imported kWh \u2212 Exported kWh); consumer pays only for net units."
+      ],
+      "detailed_explanation": "AI-GENERATED (SYLLABUS-VERIFIED): Calculating electricity bills, conducting energy audits, sizing a home rooftop solar PV system, and understanding net metering.",
+      "important_definitions": [
+        "Net Metering: A billing mechanism that credits solar PV owners for surplus electricity exported back to the utility grid.",
+        "Energy Audit: A structured survey and analysis of energy use to reduce consumption and cost."
+      ],
+      "important_formulas": [
+        "Energy (kWh) = (Power in Watts \u00d7 Hours) / 1000",
+        "Solar Size (kW) = Daily kWh / (Sun Hours \u00d7 0.8)",
+        "Net Units = Grid Import \u2212 Solar Export"
+      ],
+      "step_by_step_derivation": [
+        "If a home uses 12 kWh/day and receives 5 peak sun hours/day at 80% system efficiency, each 1 kW solar panel yields 5 \u00d7 0.8 = 4 kWh/day \u21d2 Required capacity = 12 / 4 = 3 kW."
+      ],
+      "solved_example": "A home runs four 60 W fans for 8 hrs/day and five 10 W LEDs for 6 hrs/day: Daily energy = (4\u00d760\u00d78 + 5\u00d710\u00d76)/1000 = (1920 + 300)/1000 = 2.22 kWh/day.",
+      "diagram_ascii": "[Solar Panels] \u2500\u2500\u25b6 [Inverter] \u2500\u2500\u25b6 [Home Load] <\u2500\u2500\u25b6 [Bi-Directional Net Meter] <\u2500\u2500\u25b6 [Grid]",
+      "real_world_applications": [
+        "Residential rooftop solar (PM Surya Ghar subsidy scheme)",
+        "Commercial building energy audits",
+        "Monthly utility bill optimization"
+      ],
+      "quick_revision_notes": [
+        "1 Unit of Electricity = 1 kWh = 1000 Watts \u00d7 1 hour.",
+        "Two-part tariff: Total Bill = Fixed Charge (kW) + Energy Charge (kWh).",
+        "Energy Audit: Systematic inspection of energy flows to identify waste and improve efficiency (LEDs, BLDC fans, 5-star appliances)."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "Electricity Tariff, Energy Audit, Rooftop Solar Sizing & Net Metering: Net Metering: A billing mechanism that credits solar PV owners for surplus electricity exported back to the utility grid.",
+        "four_mark": "1) Definition & Principle: Electricity tariff is the rate schedule for billing energy (kWh). Rooftop solar sizing matches daily kWh consumption to panel kW capacity, while net metering credits excess solar energy exported to the grid.\n2) Key Points: 1 Unit of Electricity = 1 kWh = 1000 Watts \u00d7 1 hour.; Two-part tariff: Total Bill = Fixed Charge (kW) + Energy Charge (kWh).; Energy Audit: Systematic inspection of energy flows to identify waste and improve efficiency (LEDs, BLDC fans, 5-star appliances).",
+        "twelve_mark": "1. Introduction & Principle: Electricity tariff is the rate schedule for billing energy (kWh). Rooftop solar sizing matches daily kWh consumption to panel kW capacity, while net metering credits excess solar energy exported to the grid.\n2. Construction / Core Concepts:\n- 1 Unit of Electricity = 1 kWh = 1000 Watts \u00d7 1 hour.\n- Two-part tariff: Total Bill = Fixed Charge (kW) + Energy Charge (kWh).\n- Energy Audit: Systematic inspection of energy flows to identify waste and improve efficiency (LEDs, BLDC fans, 5-star appliances).\n- Rooftop Solar Sizing: Required kW \u2248 Daily kWh / (Peak Sun Hours \u00d7 System Efficiency ~0.8).\n- Net Metering: Bi-directional meter records (Imported kWh \u2212 Exported kWh); consumer pays only for net units.\n3. Key Formulas: Energy (kWh) = (Power in Watts \u00d7 Hours) / 1000; Solar Size (kW) = Daily kWh / (Sun Hours \u00d7 0.8); Net Units = Grid Import \u2212 Solar Export\n4. Derivation / Mechanism: If a home uses 12 kWh/day and receives 5 peak sun hours/day at 80% system efficiency, each 1 kW solar panel yields 5 \u00d7 0.8 = 4 kWh/day \u21d2 Required capacity = 12 / 4 = 3 kW.\n5. Worked Example: A home runs four 60 W fans for 8 hrs/day and five 10 W LEDs for 6 hrs/day: Daily energy = (4\u00d760\u00d78 + 5\u00d710\u00d76)/1000 = (1920 + 300)/1000 = 2.22 kWh/day.\n6. Applications: Residential rooftop solar (PM Surya Ghar subsidy scheme), Commercial building energy audits, Monthly utility bill optimization."
+      }
+    }
+  },
+  "EEE-U5-T3": {
+    "topic_id": "EEE-U5-T3",
+    "subject": "EEE",
+    "subject_slug": "eee",
+    "unit_number": 5,
+    "unit_title": "Electric Power Generation and Electric Safety",
+    "topic": "Electric Wiring, Safety Devices (Fuses, MCBs) & Earthing",
+    "subtopics": [
+      "Residential Wiring Layout",
+      "Electrical Safety Measures",
+      "Fuses, MCB, ELCB/RCCB Circuit Breakers",
+      "Need for Earthing, Types (Plate & Pipe) & Working Principle"
+    ],
+    "source_origin": "AI-GENERATED + REF-BOOK (SYLLABUS-VERIFIED)",
+    "teacher_source": "SYLLABUS-26EEE1001T-EEE.pdf (Unit 5 SLO 6\u20139) & S.K. Bhattacharya Ref. Book Ch. 13.9\u201313.10",
+    "teacher_excerpts": [],
+    "sections": {
+      "what_is_this": "Residential wiring distributes Phase (Live), Neutral, and Earth wires safely from the main distribution board. Fuses/MCBs protect against overcurrent; earthing provides a low-resistance path to ground for fault currents.",
+      "why_we_study": "Unit 5 SLO 6\u20139 (including Practice: Measurement of earth resistance & wiring circuits) \u2014 essential for electrical safety.",
+      "basic_concepts": [
+        "Residential Wiring: Energy meter \u2192 Main switch/MCB \u2192 Distribution Board \u2192 Parallel sub-circuits (lighting 5 A, power 15 A).",
+        "Fuse: Sacrificial thin wire that melts on overcurrent (needs replacement).",
+        "MCB (Miniature Circuit Breaker): Automatic thermal-magnetic trip switch (resettable).",
+        "RCCB / ELCB: Trips within milliseconds when earth leakage current (e.g., >30 mA) is detected.",
+        "Earthing: Connects metallic appliance bodies to earth pit (charcoal + salt for low resistance) so fault current trips the breaker instead of shocking users."
+      ],
+      "detailed_explanation": "AI-GENERATED + REF-BOOK (SYLLABUS-VERIFIED): Residential distribution wiring, overcurrent/leakage protection devices, and earthing systems for shock protection.",
+      "important_definitions": [
+        "Earthing: Connecting the non-current-carrying metallic parts of electrical equipment to the general mass of earth via a low-resistance conductor."
+      ],
+      "important_formulas": [
+        "Fault Current: I_fault = V_phase / R_earth"
+      ],
+      "step_by_step_derivation": [
+        "By keeping earth resistance R_earth very low (< 1\u20135 \u03a9), any insulation fault causes a large fault current that immediately trips the MCB/fuse, keeping touch voltage safe."
+      ],
+      "solved_example": "Pipe Earthing uses a 2\u20132.5 m galvanized iron (GI) perforated pipe buried vertically in alternate layers of charcoal and salt to maintain low soil resistivity.",
+      "diagram_ascii": "Phase \u2500\u2500[MCB]\u2500\u2500\u25b6 Appliance\nBody  \u2500\u2500[Earth Wire]\u2500\u2500\u25b6 [GI Pipe / Copper Plate in Charcoal+Salt Pit]",
+      "real_world_applications": [
+        "Home & hostel electrical distribution boards",
+        "Industrial shock & fire prevention",
+        "Substation lightning & equipment grounding"
+      ],
+      "quick_revision_notes": [
+        "Residential Wiring: Energy meter \u2192 Main switch/MCB \u2192 Distribution Board \u2192 Parallel sub-circuits (lighting 5 A, power 15 A).",
+        "Fuse: Sacrificial thin wire that melts on overcurrent (needs replacement).",
+        "MCB (Miniature Circuit Breaker): Automatic thermal-magnetic trip switch (resettable)."
+      ],
+      "exam_ready_answers": {
+        "two_mark": "Electric Wiring, Safety Devices (Fuses, MCBs) & Earthing: Earthing: Connecting the non-current-carrying metallic parts of electrical equipment to the general mass of earth via a low-resistance conductor.",
+        "four_mark": "1) Definition & Principle: Residential wiring distributes Phase (Live), Neutral, and Earth wires safely from the main distribution board. Fuses/MCBs protect against overcurrent; earthing provides a low-resistance path to ground for fault currents.\n2) Key Points: Residential Wiring: Energy meter \u2192 Main switch/MCB \u2192 Distribution Board \u2192 Parallel sub-circuits (lighting 5 A, power 15 A).; Fuse: Sacrificial thin wire that melts on overcurrent (needs replacement).; MCB (Miniature Circuit Breaker): Automatic thermal-magnetic trip switch (resettable).",
+        "twelve_mark": "1. Introduction & Principle: Residential wiring distributes Phase (Live), Neutral, and Earth wires safely from the main distribution board. Fuses/MCBs protect against overcurrent; earthing provides a low-resistance path to ground for fault currents.\n2. Construction / Core Concepts:\n- Residential Wiring: Energy meter \u2192 Main switch/MCB \u2192 Distribution Board \u2192 Parallel sub-circuits (lighting 5 A, power 15 A).\n- Fuse: Sacrificial thin wire that melts on overcurrent (needs replacement).\n- MCB (Miniature Circuit Breaker): Automatic thermal-magnetic trip switch (resettable).\n- RCCB / ELCB: Trips within milliseconds when earth leakage current (e.g., >30 mA) is detected.\n- Earthing: Connects metallic appliance bodies to earth pit (charcoal + salt for low resistance) so fault current trips the breaker instead of shocking users.\n3. Key Formulas: Fault Current: I_fault = V_phase / R_earth\n4. Derivation / Mechanism: By keeping earth resistance R_earth very low (< 1\u20135 \u03a9), any insulation fault causes a large fault current that immediately trips the MCB/fuse, keeping touch voltage safe.\n5. Worked Example: Pipe Earthing uses a 2\u20132.5 m galvanized iron (GI) perforated pipe buried vertically in alternate layers of charcoal and salt to maintain low soil resistivity.\n6. Applications: Home & hostel electrical distribution boards, Industrial shock & fire prevention, Substation lightning & equipment grounding."
       }
     }
   }

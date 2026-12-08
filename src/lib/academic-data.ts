@@ -10,6 +10,8 @@ export interface TopicItem {
   topic: string;
   subtopics: string[];
   explanation: string;
+  source_origin?: string;
+  teacher_source?: string;
 }
 
 export type PriorityLevel = "HIGH PRIORITY" | "MEDIUM PRIORITY" | "LOWER PRIORITY";
@@ -24,6 +26,8 @@ export interface QuestionItem {
   source_marks: number;
   question_type: string;
   source_document: string;
+  source_origin?: string;
+  priority_basis?: string;
   is_important: boolean;
   is_repeated: boolean;
   repeated_in: string[];
@@ -140,6 +144,7 @@ export interface TopicGuide {
   unit_title: string;
   topic: string;
   subtopics: string[];
+  source_origin?: string;
   teacher_source: string;
   teacher_excerpts: string[];
   sections: {

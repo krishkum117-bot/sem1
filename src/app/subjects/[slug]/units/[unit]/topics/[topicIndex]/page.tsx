@@ -185,9 +185,16 @@ export default function TopicLearningPage() {
             <div className="text-xs font-semibold uppercase tracking-wider text-[#C084FC]">
               4. Detailed Explanation
             </div>
-            <span className="text-[11px] text-[#A1A1AA]">
-              Source: {guide.teacher_source}
-            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              {guide.source_origin && (
+                <span className="rounded-md border border-white/10 bg-[#0B0B0F] px-2 py-0.5 text-[10px] font-semibold text-[#C084FC]">
+                  {guide.source_origin}
+                </span>
+              )}
+              <span className="text-[11px] text-[#A1A1AA]">
+                Source: {guide.teacher_source}
+              </span>
+            </div>
           </div>
           <p className="mt-3 text-sm leading-relaxed text-white/90">
             {s.detailed_explanation}

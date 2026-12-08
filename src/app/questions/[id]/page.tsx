@@ -173,6 +173,11 @@ export default function QuestionDetailPage() {
               <div className="mt-1 text-sm font-bold text-white">
                 {q.priority_level}
               </div>
+              {q.priority_basis && (
+                <div className="mt-1 text-[10px] font-semibold text-[#C084FC]">
+                  {q.priority_basis}
+                </div>
+              )}
             </div>
             <div className="rounded-xl border border-white/[0.06] bg-[#0B0B0F] p-4">
               <div className="text-[11px] text-[#A1A1AA]">

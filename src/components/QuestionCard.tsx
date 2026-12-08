@@ -55,6 +55,11 @@ export function QuestionCard({ q }: { q: EnrichedQuestion }) {
               Repeated ({q.appearance_count}×)
             </span>
           )}
+          {q.source_origin?.startsWith("AI-GENERATED") && (
+            <span className="rounded-md border border-sky-500/30 bg-sky-500/10 px-2 py-0.5 text-[11px] font-medium text-sky-300">
+              AI-Generated (Syllabus)
+            </span>
+          )}
         </div>
 
         <button
